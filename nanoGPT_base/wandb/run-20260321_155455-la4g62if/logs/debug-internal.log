@@ -1,0 +1,12 @@
+{"time":"2026-03-21T15:54:55.607161122+08:00","level":"INFO","msg":"stream: starting","core version":"0.24.0"}
+{"time":"2026-03-21T15:55:25.713630713+08:00","level":"INFO","msg":"api: retrying error","error":"Post \"https://api.wandb.ai/graphql\": net/http: request canceled while waiting for connection (Client.Timeout exceeded while awaiting headers)"}
+{"time":"2026-03-21T15:55:34.261957293+08:00","level":"INFO","msg":"stream: created new stream","id":"la4g62if"}
+{"time":"2026-03-21T15:55:34.262008689+08:00","level":"INFO","msg":"handler: started","stream_id":"la4g62if"}
+{"time":"2026-03-21T15:55:34.262099058+08:00","level":"INFO","msg":"stream: started","id":"la4g62if"}
+{"time":"2026-03-21T15:55:34.262119126+08:00","level":"INFO","msg":"writer: started","stream_id":"la4g62if"}
+{"time":"2026-03-21T15:55:34.26213231+08:00","level":"INFO","msg":"sender: started","stream_id":"la4g62if"}
+{"time":"2026-03-21T15:56:50.310043586+08:00","level":"INFO","msg":"stream: closing","id":"la4g62if"}
+{"time":"2026-03-21T15:56:51.337824219+08:00","level":"INFO","msg":"fileTransfer: Close: file transfer manager closed"}
+{"time":"2026-03-21T15:56:52.068035441+08:00","level":"INFO","msg":"handler: closed","stream_id":"la4g62if"}
+{"time":"2026-03-21T15:56:52.068122184+08:00","level":"INFO","msg":"sender: closed","stream_id":"la4g62if"}
+{"time":"2026-03-21T15:56:52.06813101+08:00","level":"INFO","msg":"stream: closed","id":"la4g62if"}

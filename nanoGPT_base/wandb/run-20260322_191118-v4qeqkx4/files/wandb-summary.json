@@ -1,0 +1,1 @@
+{"_wandb":{"runtime":1002},"_runtime":1002,"mfu":6.04727793362796,"_step":14,"iter":7000,"lr":6e-05,"train/loss_random":6.852456092834473,"train/loss_l2r":6.852566719055176,"val/loss_l2r":6.84759521484375,"_timestamp":1.7741788829788377e+09,"val/loss_random":6.8477373123168945}

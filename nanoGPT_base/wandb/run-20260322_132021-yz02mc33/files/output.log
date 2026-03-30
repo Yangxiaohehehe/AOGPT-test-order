@@ -1,0 +1,174 @@
+W0322 13:20:24.822742 140289437103936 torch/fx/experimental/symbolic_shapes.py:4449] [0/0] indirect0 is not in var_ranges, defaulting to unknown range.
+W0322 13:20:24.825356 140289437103936 torch/fx/experimental/symbolic_shapes.py:4449] [0/0] indirect1 is not in var_ranges, defaulting to unknown range.
+W0322 13:20:24.844911 140289437103936 torch/fx/experimental/symbolic_shapes.py:4449] [0/0] indirect2 is not in var_ranges, defaulting to unknown range.
+step 0: train loss 10.8496, val loss 10.8493
+W0322 13:20:33.854579 140284081051200 torch/fx/experimental/symbolic_shapes.py:4449] [0/1] xindex is not in var_ranges, defaulting to unknown range.
+iter 0: loss 10.8493, time 11375.83ms, mfu -100.00%
+iter 50: loss 7.4440, time 138.32ms, mfu 6.26%
+iter 100: loss 7.4676, time 138.15ms, mfu 6.26%
+iter 150: loss 7.4243, time 138.24ms, mfu 6.26%
+iter 200: loss 7.4252, time 138.23ms, mfu 6.26%
+iter 250: loss 7.4498, time 138.28ms, mfu 6.26%
+iter 300: loss 7.4308, time 138.10ms, mfu 6.26%
+iter 350: loss 7.4760, time 138.30ms, mfu 6.26%
+iter 400: loss 7.4339, time 138.26ms, mfu 6.26%
+iter 450: loss 7.4103, time 138.36ms, mfu 6.26%
+step 500: train loss 7.4379, val loss 7.4079
+saving checkpoint to out-wikitext103-aogpt
+iter 500: loss 7.3741, time 3320.79ms, mfu 5.66%
+iter 550: loss 7.4912, time 138.32ms, mfu 5.72%
+iter 600: loss 7.4646, time 138.24ms, mfu 5.78%
+iter 650: loss 7.3165, time 138.22ms, mfu 5.83%
+iter 700: loss 7.3698, time 138.17ms, mfu 5.87%
+iter 750: loss 7.3340, time 138.22ms, mfu 5.91%
+iter 800: loss 7.3545, time 138.25ms, mfu 5.94%
+iter 850: loss 7.3534, time 138.57ms, mfu 5.98%
+iter 900: loss 7.1817, time 138.19ms, mfu 6.00%
+iter 950: loss 7.2388, time 138.22ms, mfu 6.03%
+step 1000: train loss 7.1783, val loss 7.1609
+saving checkpoint to out-wikitext103-aogpt
+iter 1000: loss 7.1936, time 3331.00ms, mfu 5.45%
+iter 1050: loss 7.1055, time 138.01ms, mfu 5.54%
+iter 1100: loss 7.1440, time 138.25ms, mfu 5.61%
+iter 1150: loss 7.1489, time 138.11ms, mfu 5.67%
+iter 1200: loss 7.1074, time 138.22ms, mfu 5.73%
+iter 1250: loss 7.0756, time 138.37ms, mfu 5.79%
+iter 1300: loss 7.1200, time 138.13ms, mfu 5.83%
+iter 1350: loss 7.1601, time 138.25ms, mfu 5.88%
+iter 1400: loss 7.1319, time 138.12ms, mfu 5.92%
+iter 1450: loss 7.0024, time 138.26ms, mfu 5.95%
+step 1500: train loss 7.0342, val loss 7.0135
+saving checkpoint to out-wikitext103-aogpt
+iter 1500: loss 7.1271, time 3320.82ms, mfu 5.38%
+iter 1550: loss 6.9782, time 138.02ms, mfu 5.47%
+iter 1600: loss 6.9743, time 138.29ms, mfu 5.55%
+iter 1650: loss 6.9463, time 138.34ms, mfu 5.62%
+iter 1700: loss 7.0350, time 138.11ms, mfu 5.69%
+iter 1750: loss 7.0135, time 138.46ms, mfu 5.74%
+iter 1800: loss 7.0511, time 138.17ms, mfu 5.80%
+iter 1850: loss 6.9404, time 138.20ms, mfu 5.84%
+iter 1900: loss 6.9822, time 138.36ms, mfu 5.88%
+iter 1950: loss 6.9989, time 138.30ms, mfu 5.92%
+step 2000: train loss 6.9531, val loss 6.9234
+saving checkpoint to out-wikitext103-aogpt
+iter 2000: loss 6.9963, time 3327.82ms, mfu 5.36%
+iter 2050: loss 7.0734, time 138.09ms, mfu 5.45%
+iter 2100: loss 6.9268, time 138.36ms, mfu 5.53%
+iter 2150: loss 6.9328, time 138.09ms, mfu 5.60%
+iter 2200: loss 6.8474, time 138.28ms, mfu 5.67%
+iter 2250: loss 6.8510, time 138.25ms, mfu 5.73%
+iter 2300: loss 6.8786, time 138.45ms, mfu 5.78%
+iter 2350: loss 6.8975, time 138.29ms, mfu 5.83%
+iter 2400: loss 6.8142, time 121.60ms, mfu 5.96%
+iter 2450: loss 6.7879, time 67.95ms, mfu 6.64%
+step 2500: train loss 6.7905, val loss 6.7749
+saving checkpoint to out-wikitext103-aogpt
+iter 2500: loss 6.7366, time 2290.02ms, mfu 6.01%
+iter 2550: loss 6.8577, time 68.09ms, mfu 6.68%
+iter 2600: loss 6.7052, time 67.84ms, mfu 7.29%
+iter 2650: loss 6.7109, time 68.06ms, mfu 7.83%
+iter 2700: loss 6.5884, time 67.86ms, mfu 8.33%
+iter 2750: loss 6.6402, time 68.10ms, mfu 8.77%
+iter 2800: loss 6.6510, time 67.59ms, mfu 9.17%
+iter 2850: loss 6.6802, time 68.10ms, mfu 9.52%
+iter 2900: loss 6.5425, time 67.62ms, mfu 9.85%
+iter 2950: loss 6.4446, time 68.10ms, mfu 10.14%
+step 3000: train loss 6.3963, val loss 6.3706
+saving checkpoint to out-wikitext103-aogpt
+iter 3000: loss 6.3528, time 2282.28ms, mfu 9.16%
+iter 3050: loss 6.2932, time 68.12ms, mfu 9.52%
+iter 3100: loss 6.2620, time 68.11ms, mfu 9.84%
+iter 3150: loss 6.3359, time 68.19ms, mfu 10.12%
+iter 3200: loss 6.1988, time 68.07ms, mfu 10.38%
+iter 3250: loss 6.1872, time 68.11ms, mfu 10.62%
+iter 3300: loss 6.2893, time 68.08ms, mfu 10.83%
+iter 3350: loss 6.0533, time 68.17ms, mfu 11.01%
+iter 3400: loss 6.1765, time 68.13ms, mfu 11.18%
+iter 3450: loss 6.0488, time 68.12ms, mfu 11.34%
+step 3500: train loss 6.0362, val loss 6.0173
+saving checkpoint to out-wikitext103-aogpt
+iter 3500: loss 6.0001, time 2287.79ms, mfu 10.24%
+iter 3550: loss 6.1266, time 67.90ms, mfu 10.49%
+iter 3600: loss 5.9658, time 68.35ms, mfu 10.71%
+iter 3650: loss 5.8831, time 67.67ms, mfu 10.92%
+iter 3700: loss 5.8804, time 68.14ms, mfu 11.10%
+iter 3750: loss 6.0038, time 67.63ms, mfu 11.27%
+iter 3800: loss 5.9012, time 67.79ms, mfu 11.42%
+iter 3850: loss 5.8314, time 67.94ms, mfu 11.55%
+iter 3900: loss 5.8257, time 68.14ms, mfu 11.67%
+iter 3950: loss 5.7566, time 67.90ms, mfu 11.78%
+step 4000: train loss 5.7978, val loss 5.7731
+saving checkpoint to out-wikitext103-aogpt
+iter 4000: loss 5.7651, time 2296.32ms, mfu 10.64%
+iter 4050: loss 5.8283, time 68.10ms, mfu 10.84%
+iter 4100: loss 5.7603, time 67.80ms, mfu 11.04%
+iter 4150: loss 5.6761, time 68.14ms, mfu 11.20%
+iter 4200: loss 5.7127, time 68.21ms, mfu 11.35%
+iter 4250: loss 5.7650, time 68.09ms, mfu 11.49%
+iter 4300: loss 5.7133, time 67.82ms, mfu 11.62%
+iter 4350: loss 5.4757, time 68.10ms, mfu 11.73%
+iter 4400: loss 5.6579, time 68.32ms, mfu 11.82%
+iter 4450: loss 5.4649, time 68.09ms, mfu 11.91%
+step 4500: train loss 5.6015, val loss 5.5720
+saving checkpoint to out-wikitext103-aogpt
+iter 4500: loss 5.4985, time 2307.26ms, mfu 10.76%
+iter 4550: loss 5.4620, time 68.14ms, mfu 10.95%
+iter 4600: loss 5.5493, time 67.99ms, mfu 11.13%
+iter 4650: loss 5.5400, time 68.10ms, mfu 11.29%
+iter 4700: loss 5.5924, time 68.07ms, mfu 11.43%
+iter 4750: loss 5.4305, time 68.12ms, mfu 11.56%
+iter 4800: loss 5.5285, time 67.92ms, mfu 11.68%
+iter 4850: loss 5.4502, time 68.10ms, mfu 11.78%
+iter 4900: loss 5.3821, time 68.04ms, mfu 11.88%
+iter 4950: loss 5.5149, time 68.07ms, mfu 11.96%
+step 5000: train loss 5.4751, val loss 5.4496
+saving checkpoint to out-wikitext103-aogpt
+iter 5000: loss 5.3120, time 2292.68ms, mfu 10.80%
+iter 5050: loss 5.4630, time 67.93ms, mfu 11.00%
+iter 5100: loss 5.4019, time 68.13ms, mfu 11.17%
+iter 5150: loss 5.5216, time 67.94ms, mfu 11.33%
+iter 5200: loss 5.3744, time 68.12ms, mfu 11.47%
+iter 5250: loss 5.3581, time 67.56ms, mfu 11.60%
+iter 5300: loss 5.3721, time 68.14ms, mfu 11.71%
+iter 5350: loss 5.5310, time 67.94ms, mfu 11.82%
+iter 5400: loss 5.4474, time 68.12ms, mfu 11.90%
+iter 5450: loss 5.3546, time 67.91ms, mfu 11.99%
+step 5500: train loss 5.3966, val loss 5.3769
+saving checkpoint to out-wikitext103-aogpt
+iter 5500: loss 5.4857, time 2304.29ms, mfu 10.83%
+iter 5550: loss 5.3996, time 68.11ms, mfu 11.02%
+iter 5600: loss 5.4495, time 67.84ms, mfu 11.19%
+iter 5650: loss 5.4706, time 68.28ms, mfu 11.34%
+iter 5700: loss 5.4016, time 68.18ms, mfu 11.48%
+iter 5750: loss 5.4179, time 68.13ms, mfu 11.60%
+iter 5800: loss 5.4485, time 67.96ms, mfu 11.71%
+iter 5850: loss 5.3529, time 68.14ms, mfu 11.81%
+iter 5900: loss 5.2772, time 68.09ms, mfu 11.90%
+iter 5950: loss 5.3522, time 68.16ms, mfu 11.98%
+step 6000: train loss 5.3587, val loss 5.3370
+saving checkpoint to out-wikitext103-aogpt
+iter 6000: loss 5.3284, time 2261.79ms, mfu 10.82%
+iter 6050: loss 5.3020, time 68.05ms, mfu 11.01%
+iter 6100: loss 5.3749, time 68.13ms, mfu 11.18%
+iter 6150: loss 5.2622, time 68.15ms, mfu 11.34%
+iter 6200: loss 5.1798, time 68.05ms, mfu 11.48%
+iter 6250: loss 5.3034, time 68.12ms, mfu 11.60%
+iter 6300: loss 5.3541, time 68.11ms, mfu 11.71%
+iter 6350: loss 5.3496, time 67.62ms, mfu 11.82%
+iter 6400: loss 5.2352, time 68.09ms, mfu 11.91%
+iter 6450: loss 5.3900, time 67.82ms, mfu 12.00%
+step 6500: train loss 5.2985, val loss 5.2869
+saving checkpoint to out-wikitext103-aogpt
+iter 6500: loss 5.3179, time 2300.57ms, mfu 10.83%
+iter 6550: loss 5.2480, time 67.97ms, mfu 11.02%
+iter 6600: loss 5.2809, time 68.11ms, mfu 11.19%
+iter 6650: loss 5.2291, time 67.95ms, mfu 11.35%
+iter 6700: loss 5.3504, time 68.13ms, mfu 11.49%
+iter 6750: loss 5.2529, time 67.62ms, mfu 11.62%
+iter 6800: loss 5.2585, time 68.13ms, mfu 11.73%
+iter 6850: loss 5.1089, time 68.00ms, mfu 11.83%
+iter 6900: loss 5.2288, time 68.11ms, mfu 11.92%
+iter 6950: loss 5.3191, time 67.98ms, mfu 12.00%
+step 7000: train loss 5.2635, val loss 5.2495
+saving checkpoint to out-wikitext103-aogpt
+iter 7000: loss 5.2499, time 2321.48ms, mfu 10.84%

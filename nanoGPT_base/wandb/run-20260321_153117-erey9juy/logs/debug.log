@@ -1,0 +1,190 @@
+2026-03-21 15:31:17,744 INFO    MainThread:173886 [wandb_setup.py:_flush():81] Current SDK version is 0.24.0
+2026-03-21 15:31:17,744 INFO    MainThread:173886 [wandb_setup.py:_flush():81] Configure stats pid to 173886
+2026-03-21 15:31:17,744 INFO    MainThread:173886 [wandb_setup.py:_flush():81] Loading settings from environment variables
+2026-03-21 15:31:17,744 INFO    MainThread:173886 [wandb_init.py:setup_run_log_directory():717] Logging user logs to /home/admin/ych/nano/nanoGPT/wandb/run-20260321_153117-erey9juy/logs/debug.log
+2026-03-21 15:31:17,745 INFO    MainThread:173886 [wandb_init.py:setup_run_log_directory():718] Logging internal logs to /home/admin/ych/nano/nanoGPT/wandb/run-20260321_153117-erey9juy/logs/debug-internal.log
+2026-03-21 15:31:17,745 INFO    MainThread:173886 [wandb_init.py:init():844] calling init triggers
+2026-03-21 15:31:17,745 INFO    MainThread:173886 [wandb_init.py:init():849] wandb.init called with sweep_config: {}
+config: {'block_size': 256, 'vocab_size': 65, 'n_layer': 6, 'n_head': 6, 'n_embd': 384, 'dropout': 0.2, 'bias': False, '_wandb': {}}
+2026-03-21 15:31:17,745 INFO    MainThread:173886 [wandb_init.py:init():892] starting backend
+2026-03-21 15:31:17,980 INFO    MainThread:173886 [wandb_init.py:init():895] sending inform_init request
+2026-03-21 15:31:17,995 INFO    MainThread:173886 [wandb_init.py:init():903] backend started and connected
+2026-03-21 15:31:18,006 INFO    MainThread:173886 [wandb_init.py:init():973] updated telemetry
+2026-03-21 15:31:18,019 INFO    MainThread:173886 [wandb_init.py:init():997] communicating run to backend with 90.0 second timeout
+2026-03-21 15:31:19,961 INFO    MainThread:173886 [wandb_init.py:init():1044] starting run threads in backend
+2026-03-21 15:31:20,027 INFO    MainThread:173886 [wandb_run.py:_console_start():2529] atexit reg
+2026-03-21 15:31:20,027 INFO    MainThread:173886 [wandb_run.py:_redirect():2377] redirect: wrap_raw
+2026-03-21 15:31:20,027 INFO    MainThread:173886 [wandb_run.py:_redirect():2446] Wrapping output streams.
+2026-03-21 15:31:20,027 INFO    MainThread:173886 [wandb_run.py:_redirect():2469] Redirects installed.
+2026-03-21 15:31:20,029 INFO    MainThread:173886 [wandb_init.py:init():1084] run started, returning control to user process
+2026-03-21 15:32:28,657 INFO    wandb-AsyncioManager-main:173886 [service_client.py:_forward_responses():80] Reached EOF.
+2026-03-21 15:32:28,657 INFO    wandb-AsyncioManager-main:173886 [mailbox.py:close():137] Closing mailbox, abandoning 1 handles.
+2026-03-21 15:32:28,932 ERROR   wandb-AsyncioManager-main:173886 [asyncio_manager.py:fn_wrap_exceptions():183] Uncaught exception in run_soon callback.
+Traceback (most recent call last):
+  File "/home/admin/anaconda3/envs/X1/lib/python3.8/site-packages/wandb/sdk/lib/asyncio_manager.py", line 181, in fn_wrap_exceptions
+    await fn()
+  File "/home/admin/anaconda3/envs/X1/lib/python3.8/site-packages/wandb/sdk/lib/service/service_client.py", line 38, in publish
+    await self._send_server_request(request)
+  File "/home/admin/anaconda3/envs/X1/lib/python3.8/site-packages/wandb/sdk/lib/service/service_client.py", line 64, in _send_server_request
+    await self._writer.drain()
+  File "/home/admin/anaconda3/envs/X1/lib/python3.8/asyncio/streams.py", line 387, in drain
+    await self._protocol._drain_helper()
+  File "/home/admin/anaconda3/envs/X1/lib/python3.8/asyncio/streams.py", line 190, in _drain_helper
+    raise ConnectionResetError('Connection lost')
+ConnectionResetError: Connection lost
+2026-03-21 15:32:28,935 ERROR   wandb-AsyncioManager-main:173886 [asyncio_manager.py:fn_wrap_exceptions():183] Uncaught exception in run_soon callback.
+Traceback (most recent call last):
+  File "/home/admin/anaconda3/envs/X1/lib/python3.8/site-packages/wandb/sdk/lib/asyncio_manager.py", line 181, in fn_wrap_exceptions
+    await fn()
+  File "/home/admin/anaconda3/envs/X1/lib/python3.8/site-packages/wandb/sdk/lib/service/service_client.py", line 38, in publish
+    await self._send_server_request(request)
+  File "/home/admin/anaconda3/envs/X1/lib/python3.8/site-packages/wandb/sdk/lib/service/service_client.py", line 64, in _send_server_request
+    await self._writer.drain()
+  File "/home/admin/anaconda3/envs/X1/lib/python3.8/asyncio/streams.py", line 387, in drain
+    await self._protocol._drain_helper()
+  File "/home/admin/anaconda3/envs/X1/lib/python3.8/asyncio/streams.py", line 190, in _drain_helper
+    raise ConnectionResetError('Connection lost')
+ConnectionResetError: Connection lost
+2026-03-21 15:32:28,936 ERROR   wandb-AsyncioManager-main:173886 [asyncio_manager.py:fn_wrap_exceptions():183] Uncaught exception in run_soon callback.
+Traceback (most recent call last):
+  File "/home/admin/anaconda3/envs/X1/lib/python3.8/site-packages/wandb/sdk/lib/asyncio_manager.py", line 181, in fn_wrap_exceptions
+    await fn()
+  File "/home/admin/anaconda3/envs/X1/lib/python3.8/site-packages/wandb/sdk/lib/service/service_client.py", line 38, in publish
+    await self._send_server_request(request)
+  File "/home/admin/anaconda3/envs/X1/lib/python3.8/site-packages/wandb/sdk/lib/service/service_client.py", line 64, in _send_server_request
+    await self._writer.drain()
+  File "/home/admin/anaconda3/envs/X1/lib/python3.8/asyncio/streams.py", line 387, in drain
+    await self._protocol._drain_helper()
+  File "/home/admin/anaconda3/envs/X1/lib/python3.8/asyncio/streams.py", line 190, in _drain_helper
+    raise ConnectionResetError('Connection lost')
+ConnectionResetError: Connection lost
+2026-03-21 15:32:28,937 ERROR   wandb-AsyncioManager-main:173886 [asyncio_manager.py:fn_wrap_exceptions():183] Uncaught exception in run_soon callback.
+Traceback (most recent call last):
+  File "/home/admin/anaconda3/envs/X1/lib/python3.8/site-packages/wandb/sdk/lib/asyncio_manager.py", line 181, in fn_wrap_exceptions
+    await fn()
+  File "/home/admin/anaconda3/envs/X1/lib/python3.8/site-packages/wandb/sdk/lib/service/service_client.py", line 38, in publish
+    await self._send_server_request(request)
+  File "/home/admin/anaconda3/envs/X1/lib/python3.8/site-packages/wandb/sdk/lib/service/service_client.py", line 64, in _send_server_request
+    await self._writer.drain()
+  File "/home/admin/anaconda3/envs/X1/lib/python3.8/asyncio/streams.py", line 387, in drain
+    await self._protocol._drain_helper()
+  File "/home/admin/anaconda3/envs/X1/lib/python3.8/asyncio/streams.py", line 190, in _drain_helper
+    raise ConnectionResetError('Connection lost')
+ConnectionResetError: Connection lost
+2026-03-21 15:32:28,938 ERROR   wandb-AsyncioManager-main:173886 [asyncio_manager.py:fn_wrap_exceptions():183] Uncaught exception in run_soon callback.
+Traceback (most recent call last):
+  File "/home/admin/anaconda3/envs/X1/lib/python3.8/site-packages/wandb/sdk/lib/asyncio_manager.py", line 181, in fn_wrap_exceptions
+    await fn()
+  File "/home/admin/anaconda3/envs/X1/lib/python3.8/site-packages/wandb/sdk/lib/service/service_client.py", line 38, in publish
+    await self._send_server_request(request)
+  File "/home/admin/anaconda3/envs/X1/lib/python3.8/site-packages/wandb/sdk/lib/service/service_client.py", line 64, in _send_server_request
+    await self._writer.drain()
+  File "/home/admin/anaconda3/envs/X1/lib/python3.8/asyncio/streams.py", line 387, in drain
+    await self._protocol._drain_helper()
+  File "/home/admin/anaconda3/envs/X1/lib/python3.8/asyncio/streams.py", line 190, in _drain_helper
+    raise ConnectionResetError('Connection lost')
+ConnectionResetError: Connection lost
+2026-03-21 15:32:28,938 ERROR   wandb-AsyncioManager-main:173886 [asyncio_manager.py:fn_wrap_exceptions():183] Uncaught exception in run_soon callback.
+Traceback (most recent call last):
+  File "/home/admin/anaconda3/envs/X1/lib/python3.8/site-packages/wandb/sdk/lib/asyncio_manager.py", line 181, in fn_wrap_exceptions
+    await fn()
+  File "/home/admin/anaconda3/envs/X1/lib/python3.8/site-packages/wandb/sdk/lib/service/service_client.py", line 38, in publish
+    await self._send_server_request(request)
+  File "/home/admin/anaconda3/envs/X1/lib/python3.8/site-packages/wandb/sdk/lib/service/service_client.py", line 64, in _send_server_request
+    await self._writer.drain()
+  File "/home/admin/anaconda3/envs/X1/lib/python3.8/asyncio/streams.py", line 387, in drain
+    await self._protocol._drain_helper()
+  File "/home/admin/anaconda3/envs/X1/lib/python3.8/asyncio/streams.py", line 190, in _drain_helper
+    raise ConnectionResetError('Connection lost')
+ConnectionResetError: Connection lost
+2026-03-21 15:32:28,938 ERROR   wandb-AsyncioManager-main:173886 [asyncio_manager.py:fn_wrap_exceptions():183] Uncaught exception in run_soon callback.
+Traceback (most recent call last):
+  File "/home/admin/anaconda3/envs/X1/lib/python3.8/site-packages/wandb/sdk/lib/asyncio_manager.py", line 181, in fn_wrap_exceptions
+    await fn()
+  File "/home/admin/anaconda3/envs/X1/lib/python3.8/site-packages/wandb/sdk/lib/service/service_client.py", line 38, in publish
+    await self._send_server_request(request)
+  File "/home/admin/anaconda3/envs/X1/lib/python3.8/site-packages/wandb/sdk/lib/service/service_client.py", line 64, in _send_server_request
+    await self._writer.drain()
+  File "/home/admin/anaconda3/envs/X1/lib/python3.8/asyncio/streams.py", line 387, in drain
+    await self._protocol._drain_helper()
+  File "/home/admin/anaconda3/envs/X1/lib/python3.8/asyncio/streams.py", line 190, in _drain_helper
+    raise ConnectionResetError('Connection lost')
+ConnectionResetError: Connection lost
+2026-03-21 15:32:28,938 ERROR   wandb-AsyncioManager-main:173886 [asyncio_manager.py:fn_wrap_exceptions():183] Uncaught exception in run_soon callback.
+Traceback (most recent call last):
+  File "/home/admin/anaconda3/envs/X1/lib/python3.8/site-packages/wandb/sdk/lib/asyncio_manager.py", line 181, in fn_wrap_exceptions
+    await fn()
+  File "/home/admin/anaconda3/envs/X1/lib/python3.8/site-packages/wandb/sdk/lib/service/service_client.py", line 38, in publish
+    await self._send_server_request(request)
+  File "/home/admin/anaconda3/envs/X1/lib/python3.8/site-packages/wandb/sdk/lib/service/service_client.py", line 64, in _send_server_request
+    await self._writer.drain()
+  File "/home/admin/anaconda3/envs/X1/lib/python3.8/asyncio/streams.py", line 387, in drain
+    await self._protocol._drain_helper()
+  File "/home/admin/anaconda3/envs/X1/lib/python3.8/asyncio/streams.py", line 190, in _drain_helper
+    raise ConnectionResetError('Connection lost')
+ConnectionResetError: Connection lost
+2026-03-21 15:32:28,938 ERROR   wandb-AsyncioManager-main:173886 [asyncio_manager.py:fn_wrap_exceptions():183] Uncaught exception in run_soon callback.
+Traceback (most recent call last):
+  File "/home/admin/anaconda3/envs/X1/lib/python3.8/site-packages/wandb/sdk/lib/asyncio_manager.py", line 181, in fn_wrap_exceptions
+    await fn()
+  File "/home/admin/anaconda3/envs/X1/lib/python3.8/site-packages/wandb/sdk/lib/service/service_client.py", line 38, in publish
+    await self._send_server_request(request)
+  File "/home/admin/anaconda3/envs/X1/lib/python3.8/site-packages/wandb/sdk/lib/service/service_client.py", line 64, in _send_server_request
+    await self._writer.drain()
+  File "/home/admin/anaconda3/envs/X1/lib/python3.8/asyncio/streams.py", line 387, in drain
+    await self._protocol._drain_helper()
+  File "/home/admin/anaconda3/envs/X1/lib/python3.8/asyncio/streams.py", line 190, in _drain_helper
+    raise ConnectionResetError('Connection lost')
+ConnectionResetError: Connection lost
+2026-03-21 15:32:28,938 ERROR   wandb-AsyncioManager-main:173886 [asyncio_manager.py:fn_wrap_exceptions():183] Uncaught exception in run_soon callback.
+Traceback (most recent call last):
+  File "/home/admin/anaconda3/envs/X1/lib/python3.8/site-packages/wandb/sdk/lib/asyncio_manager.py", line 181, in fn_wrap_exceptions
+    await fn()
+  File "/home/admin/anaconda3/envs/X1/lib/python3.8/site-packages/wandb/sdk/lib/service/service_client.py", line 38, in publish
+    await self._send_server_request(request)
+  File "/home/admin/anaconda3/envs/X1/lib/python3.8/site-packages/wandb/sdk/lib/service/service_client.py", line 64, in _send_server_request
+    await self._writer.drain()
+  File "/home/admin/anaconda3/envs/X1/lib/python3.8/asyncio/streams.py", line 387, in drain
+    await self._protocol._drain_helper()
+  File "/home/admin/anaconda3/envs/X1/lib/python3.8/asyncio/streams.py", line 190, in _drain_helper
+    raise ConnectionResetError('Connection lost')
+ConnectionResetError: Connection lost
+2026-03-21 15:32:28,938 ERROR   wandb-AsyncioManager-main:173886 [asyncio_manager.py:fn_wrap_exceptions():183] Uncaught exception in run_soon callback.
+Traceback (most recent call last):
+  File "/home/admin/anaconda3/envs/X1/lib/python3.8/site-packages/wandb/sdk/lib/asyncio_manager.py", line 181, in fn_wrap_exceptions
+    await fn()
+  File "/home/admin/anaconda3/envs/X1/lib/python3.8/site-packages/wandb/sdk/lib/service/service_client.py", line 38, in publish
+    await self._send_server_request(request)
+  File "/home/admin/anaconda3/envs/X1/lib/python3.8/site-packages/wandb/sdk/lib/service/service_client.py", line 64, in _send_server_request
+    await self._writer.drain()
+  File "/home/admin/anaconda3/envs/X1/lib/python3.8/asyncio/streams.py", line 387, in drain
+    await self._protocol._drain_helper()
+  File "/home/admin/anaconda3/envs/X1/lib/python3.8/asyncio/streams.py", line 190, in _drain_helper
+    raise ConnectionResetError('Connection lost')
+ConnectionResetError: Connection lost
+2026-03-21 15:32:28,938 ERROR   wandb-AsyncioManager-main:173886 [asyncio_manager.py:fn_wrap_exceptions():183] Uncaught exception in run_soon callback.
+Traceback (most recent call last):
+  File "/home/admin/anaconda3/envs/X1/lib/python3.8/site-packages/wandb/sdk/lib/asyncio_manager.py", line 181, in fn_wrap_exceptions
+    await fn()
+  File "/home/admin/anaconda3/envs/X1/lib/python3.8/site-packages/wandb/sdk/lib/service/service_client.py", line 38, in publish
+    await self._send_server_request(request)
+  File "/home/admin/anaconda3/envs/X1/lib/python3.8/site-packages/wandb/sdk/lib/service/service_client.py", line 64, in _send_server_request
+    await self._writer.drain()
+  File "/home/admin/anaconda3/envs/X1/lib/python3.8/asyncio/streams.py", line 387, in drain
+    await self._protocol._drain_helper()
+  File "/home/admin/anaconda3/envs/X1/lib/python3.8/asyncio/streams.py", line 190, in _drain_helper
+    raise ConnectionResetError('Connection lost')
+ConnectionResetError: Connection lost
+2026-03-21 15:32:28,938 ERROR   wandb-AsyncioManager-main:173886 [asyncio_manager.py:fn_wrap_exceptions():183] Uncaught exception in run_soon callback.
+Traceback (most recent call last):
+  File "/home/admin/anaconda3/envs/X1/lib/python3.8/site-packages/wandb/sdk/lib/asyncio_manager.py", line 181, in fn_wrap_exceptions
+    await fn()
+  File "/home/admin/anaconda3/envs/X1/lib/python3.8/site-packages/wandb/sdk/lib/service/service_client.py", line 38, in publish
+    await self._send_server_request(request)
+  File "/home/admin/anaconda3/envs/X1/lib/python3.8/site-packages/wandb/sdk/lib/service/service_client.py", line 64, in _send_server_request
+    await self._writer.drain()
+  File "/home/admin/anaconda3/envs/X1/lib/python3.8/asyncio/streams.py", line 387, in drain
+    await self._protocol._drain_helper()
+  File "/home/admin/anaconda3/envs/X1/lib/python3.8/asyncio/streams.py", line 190, in _drain_helper
+    raise ConnectionResetError('Connection lost')
+ConnectionResetError: Connection lost

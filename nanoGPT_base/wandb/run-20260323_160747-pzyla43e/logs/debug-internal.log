@@ -1,0 +1,7 @@
+{"time":"2026-03-23T16:07:47.323808738+08:00","level":"INFO","msg":"stream: starting","core version":"0.24.0"}
+{"time":"2026-03-23T16:07:48.299536757+08:00","level":"INFO","msg":"stream: created new stream","id":"pzyla43e"}
+{"time":"2026-03-23T16:07:48.299593674+08:00","level":"INFO","msg":"handler: started","stream_id":"pzyla43e"}
+{"time":"2026-03-23T16:07:48.299838192+08:00","level":"INFO","msg":"stream: started","id":"pzyla43e"}
+{"time":"2026-03-23T16:07:48.29994917+08:00","level":"INFO","msg":"sender: started","stream_id":"pzyla43e"}
+{"time":"2026-03-23T16:07:48.299969398+08:00","level":"INFO","msg":"writer: started","stream_id":"pzyla43e"}
+{"time":"2026-03-23T16:07:59.227439836+08:00","level":"INFO","msg":"stream: closing","id":"pzyla43e"}

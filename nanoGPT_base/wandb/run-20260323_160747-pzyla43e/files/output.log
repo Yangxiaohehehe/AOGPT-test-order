@@ -1,0 +1,22 @@
+W0323 16:07:51.234580 139648220137280 torch/fx/experimental/symbolic_shapes.py:4449] [0/0] indirect0 is not in var_ranges, defaulting to unknown range.
+W0323 16:07:51.237349 139648220137280 torch/fx/experimental/symbolic_shapes.py:4449] [0/0] indirect1 is not in var_ranges, defaulting to unknown range.
+W0323 16:07:51.261768 139648220137280 torch/fx/experimental/symbolic_shapes.py:4449] [0/0] indirect2 is not in var_ranges, defaulting to unknown range.
+W0323 16:07:54.511258 139648220137280 torch/fx/experimental/symbolic_shapes.py:4449] [0/1] indirect0 is not in var_ranges, defaulting to unknown range.
+W0323 16:07:54.513626 139648220137280 torch/fx/experimental/symbolic_shapes.py:4449] [0/1] indirect1 is not in var_ranges, defaulting to unknown range.
+W0323 16:07:54.534673 139648220137280 torch/fx/experimental/symbolic_shapes.py:4449] [0/1] indirect2 is not in var_ranges, defaulting to unknown range.
+Traceback (most recent call last):
+  File "train.py", line 383, in <module>
+    losses = estimate_loss()
+  File "/home/admin/anaconda3/envs/X1/lib/python3.8/site-packages/torch/utils/_contextlib.py", line 116, in decorate_context
+    return func(*args, **kwargs)
+  File "train.py", line 292, in estimate_loss
+    losses[k] = loss.item()
+KeyboardInterrupt
+Traceback (most recent call last):
+  File "train.py", line 383, in <module>
+    losses = estimate_loss()
+  File "/home/admin/anaconda3/envs/X1/lib/python3.8/site-packages/torch/utils/_contextlib.py", line 116, in decorate_context
+    return func(*args, **kwargs)
+  File "train.py", line 292, in estimate_loss
+    losses[k] = loss.item()
+KeyboardInterrupt

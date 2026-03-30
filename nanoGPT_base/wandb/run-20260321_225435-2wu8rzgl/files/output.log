@@ -1,0 +1,22 @@
+Traceback (most recent call last):
+  File "train_Random.py", line 273, in <module>
+    losses = estimate_loss()
+  File "/home/admin/anaconda3/envs/X1/lib/python3.8/site-packages/torch/utils/_contextlib.py", line 116, in decorate_context
+    return func(*args, **kwargs)
+  File "train_Random.py", line 233, in estimate_loss
+    logits, loss = model(X, mode='Random_CL')
+  File "/home/admin/anaconda3/envs/X1/lib/python3.8/site-packages/torch/nn/modules/module.py", line 1553, in _wrapped_call_impl
+    return self._call_impl(*args, **kwargs)
+  File "/home/admin/anaconda3/envs/X1/lib/python3.8/site-packages/torch/nn/modules/module.py", line 1562, in _call_impl
+    return forward_call(*args, **kwargs)
+  File "/home/admin/anaconda3/envs/X1/lib/python3.8/site-packages/torch/_dynamo/eval_frame.py", line 433, in _fn
+    return fn(*args, **kwargs)
+  File "/home/admin/anaconda3/envs/X1/lib/python3.8/site-packages/torch/nn/modules/module.py", line 1553, in _wrapped_call_impl
+    return self._call_impl(*args, **kwargs)
+  File "/home/admin/anaconda3/envs/X1/lib/python3.8/site-packages/torch/nn/modules/module.py", line 1562, in _call_impl
+    return forward_call(*args, **kwargs)
+  File "/home/admin/ych/nano/nanoGPT/AOGPT.py", line 249, in forward
+    def forward(self, idx, mode='Random', orders=None, random_ratio=None):
+  File "/home/admin/ych/nano/nanoGPT/AOGPT.py", line 266, in torch_dynamo_resume_in_forward_at_266
+    assert random_ratio is not None
+AssertionError

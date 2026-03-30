@@ -1,0 +1,1 @@
+{"_timestamp":1.7741611175626433e+09,"iter":7000,"_step":14,"_runtime":1031,"lr":6e-05,"val/loss_l2r":6.872794151306152,"val/loss_random":6.873236656188965,"train/loss_l2r":6.87300968170166,"mfu":5.907827225241881,"train/loss_random":6.8728132247924805,"_wandb":{"runtime":1031}}

@@ -1,0 +1,50 @@
+{
+  "os": "Linux-6.5.0-18-generic-x86_64-with-glibc2.10",
+  "python": "CPython 3.8.5",
+  "startedAt": "2026-03-21T08:15:46.077782Z",
+  "args": [
+    "config/train_shakespeare.py"
+  ],
+  "program": "train.py",
+  "codePath": "train.py",
+  "codePathLocal": "train.py",
+  "git": {
+    "remote": "https://github.com/karpathy/nanoGPT.git",
+    "commit": "3adf61e154c3fe3fca428ad6bc3818b27a3b8291"
+  },
+  "email": "chenheyang15@gmail.com",
+  "root": "/home/admin/ych/nano/nanoGPT",
+  "host": "sds4090",
+  "executable": "/home/admin/anaconda3/envs/X1/bin/python",
+  "cpu_count": 16,
+  "cpu_count_logical": 32,
+  "gpu": "NVIDIA GeForce RTX 4090",
+  "gpu_count": 2,
+  "disk": {
+    "/": {
+      "total": "1967317549056",
+      "used": "1237169410048"
+    }
+  },
+  "memory": {
+    "total": "32732332032"
+  },
+  "gpu_nvidia": [
+    {
+      "name": "NVIDIA GeForce RTX 4090",
+      "memoryTotal": "25757220864",
+      "cudaCores": 16384,
+      "architecture": "Ada",
+      "uuid": "GPU-4b76a00a-502c-b520-7ef6-1ed4619b8c7f"
+    },
+    {
+      "name": "NVIDIA GeForce RTX 4090",
+      "memoryTotal": "25757220864",
+      "cudaCores": 16384,
+      "architecture": "Ada",
+      "uuid": "GPU-d7d73df7-967a-27c4-8dbb-4be0727b1240"
+    }
+  ],
+  "cudaVersion": "12.4",
+  "writerId": "eg1goh2iy5nqcuzpzxgia0r2jnao52eq"
+}

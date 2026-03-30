@@ -1,0 +1,174 @@
+W0323 12:56:26.778374 140067011094336 torch/fx/experimental/symbolic_shapes.py:4449] [0/0] indirect0 is not in var_ranges, defaulting to unknown range.
+W0323 12:56:26.780942 140067011094336 torch/fx/experimental/symbolic_shapes.py:4449] [0/0] indirect1 is not in var_ranges, defaulting to unknown range.
+W0323 12:56:26.800802 140067011094336 torch/fx/experimental/symbolic_shapes.py:4449] [0/0] indirect2 is not in var_ranges, defaulting to unknown range.
+step 0: train loss 10.8519, val loss 10.8520
+W0323 12:56:33.642257 140061806683712 torch/fx/experimental/symbolic_shapes.py:4449] [0/1] xindex is not in var_ranges, defaulting to unknown range.
+iter 0: loss 10.8493, time 8719.83ms, mfu -100.00%
+iter 50: loss 7.5215, time 63.39ms, mfu 13.69%
+iter 100: loss 7.3993, time 63.62ms, mfu 13.68%
+iter 150: loss 7.3911, time 63.00ms, mfu 13.69%
+iter 200: loss 7.4526, time 63.31ms, mfu 13.69%
+iter 250: loss 7.4432, time 63.43ms, mfu 13.69%
+iter 300: loss 7.4000, time 63.28ms, mfu 13.70%
+iter 350: loss 7.4332, time 63.36ms, mfu 13.70%
+iter 400: loss 7.3606, time 62.44ms, mfu 13.72%
+iter 450: loss 7.4294, time 62.40ms, mfu 13.73%
+step 500: train loss 7.4038, val loss 7.3806
+saving checkpoint to results/wikitext103-wandb-256-permute-seeds-20260323/ar-permute-seed7
+iter 500: loss 7.4019, time 1468.17ms, mfu 12.42%
+iter 550: loss 7.4029, time 62.39ms, mfu 12.57%
+iter 600: loss 7.2371, time 62.36ms, mfu 12.70%
+iter 650: loss 7.1796, time 63.39ms, mfu 12.80%
+iter 700: loss 7.0547, time 63.49ms, mfu 12.89%
+iter 750: loss 6.7817, time 63.37ms, mfu 12.97%
+iter 800: loss 6.7816, time 62.86ms, mfu 13.05%
+iter 850: loss 6.5984, time 63.22ms, mfu 13.12%
+iter 900: loss 6.5024, time 63.42ms, mfu 13.18%
+iter 950: loss 6.4447, time 62.87ms, mfu 13.24%
+step 1000: train loss 6.3096, val loss 6.2879
+saving checkpoint to results/wikitext103-wandb-256-permute-seeds-20260323/ar-permute-seed7
+iter 1000: loss 6.3540, time 1527.79ms, mfu 11.97%
+iter 1050: loss 6.1294, time 63.45ms, mfu 12.14%
+iter 1100: loss 6.1642, time 63.21ms, mfu 12.30%
+iter 1150: loss 6.0378, time 63.27ms, mfu 12.44%
+iter 1200: loss 5.9686, time 63.41ms, mfu 12.57%
+iter 1250: loss 5.9104, time 63.18ms, mfu 12.68%
+iter 1300: loss 5.7568, time 63.35ms, mfu 12.79%
+iter 1350: loss 5.7730, time 63.47ms, mfu 12.87%
+iter 1400: loss 5.8817, time 63.39ms, mfu 12.96%
+iter 1450: loss 5.8721, time 63.07ms, mfu 13.04%
+step 1500: train loss 5.7619, val loss 5.7507
+saving checkpoint to results/wikitext103-wandb-256-permute-seeds-20260323/ar-permute-seed7
+iter 1500: loss 5.8513, time 1524.47ms, mfu 11.79%
+iter 1550: loss 5.7463, time 63.24ms, mfu 11.98%
+iter 1600: loss 5.7503, time 63.50ms, mfu 12.15%
+iter 1650: loss 5.7531, time 63.18ms, mfu 12.31%
+iter 1700: loss 5.5638, time 63.43ms, mfu 12.45%
+iter 1750: loss 5.6030, time 63.18ms, mfu 12.58%
+iter 1800: loss 5.5579, time 63.44ms, mfu 12.69%
+iter 1850: loss 5.5694, time 63.22ms, mfu 12.79%
+iter 1900: loss 5.6459, time 63.43ms, mfu 12.88%
+iter 1950: loss 5.6484, time 63.28ms, mfu 12.96%
+step 2000: train loss 5.5101, val loss 5.4717
+saving checkpoint to results/wikitext103-wandb-256-permute-seeds-20260323/ar-permute-seed7
+iter 2000: loss 5.3870, time 1526.77ms, mfu 11.72%
+iter 2050: loss 5.5374, time 63.24ms, mfu 11.92%
+iter 2100: loss 5.4680, time 63.70ms, mfu 12.09%
+iter 2150: loss 5.5240, time 63.44ms, mfu 12.25%
+iter 2200: loss 5.2936, time 63.24ms, mfu 12.40%
+iter 2250: loss 5.4317, time 63.34ms, mfu 12.53%
+iter 2300: loss 5.4507, time 63.23ms, mfu 12.65%
+iter 2350: loss 5.3292, time 63.48ms, mfu 12.75%
+iter 2400: loss 5.3875, time 62.95ms, mfu 12.85%
+iter 2450: loss 5.3536, time 63.41ms, mfu 12.94%
+step 2500: train loss 5.3367, val loss 5.3104
+saving checkpoint to results/wikitext103-wandb-256-permute-seeds-20260323/ar-permute-seed7
+iter 2500: loss 5.2436, time 1526.97ms, mfu 11.70%
+iter 2550: loss 5.3397, time 63.04ms, mfu 11.91%
+iter 2600: loss 5.3614, time 63.40ms, mfu 12.09%
+iter 2650: loss 5.2489, time 63.43ms, mfu 12.24%
+iter 2700: loss 5.3944, time 63.43ms, mfu 12.39%
+iter 2750: loss 5.2967, time 63.36ms, mfu 12.52%
+iter 2800: loss 5.2448, time 63.13ms, mfu 12.64%
+iter 2850: loss 5.3075, time 62.98ms, mfu 12.76%
+iter 2900: loss 5.3592, time 63.17ms, mfu 12.85%
+iter 2950: loss 5.1170, time 62.93ms, mfu 12.95%
+step 3000: train loss 5.2321, val loss 5.1991
+saving checkpoint to results/wikitext103-wandb-256-permute-seeds-20260323/ar-permute-seed7
+iter 3000: loss 5.3053, time 1529.45ms, mfu 11.71%
+iter 3050: loss 5.2109, time 63.37ms, mfu 11.91%
+iter 3100: loss 5.0969, time 63.43ms, mfu 12.09%
+iter 3150: loss 5.0280, time 63.41ms, mfu 12.25%
+iter 3200: loss 5.1371, time 63.20ms, mfu 12.39%
+iter 3250: loss 5.1097, time 63.37ms, mfu 12.52%
+iter 3300: loss 5.1333, time 63.04ms, mfu 12.65%
+iter 3350: loss 5.1711, time 63.08ms, mfu 12.76%
+iter 3400: loss 5.2036, time 63.44ms, mfu 12.85%
+iter 3450: loss 5.0437, time 62.64ms, mfu 12.95%
+step 3500: train loss 5.1526, val loss 5.1042
+saving checkpoint to results/wikitext103-wandb-256-permute-seeds-20260323/ar-permute-seed7
+iter 3500: loss 5.0306, time 1530.25ms, mfu 11.71%
+iter 3550: loss 5.0523, time 63.59ms, mfu 11.91%
+iter 3600: loss 5.1916, time 63.19ms, mfu 12.09%
+iter 3650: loss 5.0855, time 63.35ms, mfu 12.25%
+iter 3700: loss 5.1185, time 63.17ms, mfu 12.40%
+iter 3750: loss 5.1607, time 63.32ms, mfu 12.53%
+iter 3800: loss 5.1046, time 63.43ms, mfu 12.64%
+iter 3850: loss 4.9412, time 63.26ms, mfu 12.75%
+iter 3900: loss 5.1341, time 63.39ms, mfu 12.85%
+iter 3950: loss 5.1478, time 63.41ms, mfu 12.93%
+step 4000: train loss 5.0745, val loss 5.0556
+saving checkpoint to results/wikitext103-wandb-256-permute-seeds-20260323/ar-permute-seed7
+iter 4000: loss 5.1165, time 1516.32ms, mfu 11.69%
+iter 4050: loss 5.0010, time 63.18ms, mfu 11.90%
+iter 4100: loss 4.9956, time 63.43ms, mfu 12.08%
+iter 4150: loss 5.0186, time 63.28ms, mfu 12.24%
+iter 4200: loss 5.0629, time 63.47ms, mfu 12.38%
+iter 4250: loss 5.1448, time 63.46ms, mfu 12.51%
+iter 4300: loss 4.9727, time 63.04ms, mfu 12.64%
+iter 4350: loss 5.0961, time 62.94ms, mfu 12.75%
+iter 4400: loss 4.9499, time 63.34ms, mfu 12.85%
+iter 4450: loss 5.0240, time 63.39ms, mfu 12.93%
+step 4500: train loss 5.0264, val loss 5.0008
+saving checkpoint to results/wikitext103-wandb-256-permute-seeds-20260323/ar-permute-seed7
+iter 4500: loss 4.9768, time 1527.02ms, mfu 11.70%
+iter 4550: loss 4.9695, time 63.40ms, mfu 11.89%
+iter 4600: loss 5.0495, time 63.37ms, mfu 12.07%
+iter 4650: loss 5.0415, time 63.50ms, mfu 12.23%
+iter 4700: loss 5.0266, time 63.20ms, mfu 12.38%
+iter 4750: loss 5.0665, time 63.18ms, mfu 12.52%
+iter 4800: loss 4.9377, time 63.45ms, mfu 12.63%
+iter 4850: loss 4.9414, time 63.44ms, mfu 12.74%
+iter 4900: loss 5.0187, time 63.37ms, mfu 12.83%
+iter 4950: loss 5.0173, time 63.24ms, mfu 12.92%
+step 5000: train loss 4.9811, val loss 4.9666
+saving checkpoint to results/wikitext103-wandb-256-permute-seeds-20260323/ar-permute-seed7
+iter 5000: loss 5.0355, time 1506.56ms, mfu 11.69%
+iter 5050: loss 5.0493, time 63.20ms, mfu 11.89%
+iter 5100: loss 5.1144, time 63.38ms, mfu 12.07%
+iter 5150: loss 5.0172, time 63.02ms, mfu 12.24%
+iter 5200: loss 4.8867, time 63.46ms, mfu 12.39%
+iter 5250: loss 5.0616, time 63.44ms, mfu 12.52%
+iter 5300: loss 4.9187, time 63.40ms, mfu 12.63%
+iter 5350: loss 4.8649, time 62.98ms, mfu 12.75%
+iter 5400: loss 5.0166, time 63.58ms, mfu 12.84%
+iter 5450: loss 4.8572, time 63.74ms, mfu 12.91%
+step 5500: train loss 4.9526, val loss 4.9424
+saving checkpoint to results/wikitext103-wandb-256-permute-seeds-20260323/ar-permute-seed7
+iter 5500: loss 4.9583, time 1507.43ms, mfu 11.68%
+iter 5550: loss 4.7781, time 63.68ms, mfu 11.88%
+iter 5600: loss 4.9339, time 63.12ms, mfu 12.06%
+iter 5650: loss 4.8801, time 62.84ms, mfu 12.24%
+iter 5700: loss 4.9787, time 63.42ms, mfu 12.38%
+iter 5750: loss 4.8219, time 63.66ms, mfu 12.51%
+iter 5800: loss 4.7333, time 63.42ms, mfu 12.62%
+iter 5850: loss 4.9988, time 63.31ms, mfu 12.73%
+iter 5900: loss 4.7532, time 63.17ms, mfu 12.83%
+iter 5950: loss 4.8683, time 63.48ms, mfu 12.92%
+step 6000: train loss 4.9326, val loss 4.9254
+saving checkpoint to results/wikitext103-wandb-256-permute-seeds-20260323/ar-permute-seed7
+iter 6000: loss 4.8729, time 1517.13ms, mfu 11.68%
+iter 6050: loss 5.0743, time 63.64ms, mfu 11.88%
+iter 6100: loss 4.9413, time 63.09ms, mfu 12.07%
+iter 6150: loss 5.0079, time 63.06ms, mfu 12.24%
+iter 6200: loss 4.9590, time 63.37ms, mfu 12.38%
+iter 6250: loss 4.9601, time 62.93ms, mfu 12.52%
+iter 6300: loss 4.9419, time 63.51ms, mfu 12.64%
+iter 6350: loss 4.9984, time 62.91ms, mfu 12.75%
+iter 6400: loss 4.8873, time 63.17ms, mfu 12.85%
+iter 6450: loss 4.8447, time 63.40ms, mfu 12.93%
+step 6500: train loss 4.9160, val loss 4.8949
+saving checkpoint to results/wikitext103-wandb-256-permute-seeds-20260323/ar-permute-seed7
+iter 6500: loss 5.0667, time 1527.81ms, mfu 11.70%
+iter 6550: loss 5.0350, time 63.46ms, mfu 11.90%
+iter 6600: loss 4.9298, time 63.46ms, mfu 12.07%
+iter 6650: loss 4.8236, time 63.37ms, mfu 12.24%
+iter 6700: loss 4.9678, time 63.49ms, mfu 12.38%
+iter 6750: loss 5.1245, time 62.87ms, mfu 12.52%
+iter 6800: loss 4.8074, time 63.40ms, mfu 12.64%
+iter 6850: loss 4.9263, time 63.40ms, mfu 12.74%
+iter 6900: loss 4.9301, time 63.47ms, mfu 12.84%
+iter 6950: loss 4.9490, time 63.02ms, mfu 12.93%
+step 7000: train loss 4.9048, val loss 4.8851
+saving checkpoint to results/wikitext103-wandb-256-permute-seeds-20260323/ar-permute-seed7
+iter 7000: loss 4.9417, time 1537.90ms, mfu 11.69%

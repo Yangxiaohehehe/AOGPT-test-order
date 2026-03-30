@@ -1,0 +1,191 @@
+W0323 15:46:56.105770 140235451905856 torch/fx/experimental/symbolic_shapes.py:4449] [0/0] indirect0 is not in var_ranges, defaulting to unknown range.
+W0323 15:46:56.108906 140235451905856 torch/fx/experimental/symbolic_shapes.py:4449] [0/0] indirect1 is not in var_ranges, defaulting to unknown range.
+W0323 15:46:56.138553 140235451905856 torch/fx/experimental/symbolic_shapes.py:4449] [0/0] indirect2 is not in var_ranges, defaulting to unknown range.
+step 0: train loss 10.9393, val loss 10.9401
+W0323 15:47:07.560188 140235451905856 torch/fx/experimental/symbolic_shapes.py:4449] [0/1] indirect0 is not in var_ranges, defaulting to unknown range.
+W0323 15:47:07.562705 140235451905856 torch/fx/experimental/symbolic_shapes.py:4449] [0/1] indirect1 is not in var_ranges, defaulting to unknown range.
+W0323 15:47:07.585164 140235451905856 torch/fx/experimental/symbolic_shapes.py:4449] [0/1] indirect2 is not in var_ranges, defaulting to unknown range.
+W0323 15:47:24.600844 140225774872128 torch/fx/experimental/symbolic_shapes.py:4449] [0/2] xindex is not in var_ranges, defaulting to unknown range.
+iter 0: loss 10.9431, time 34945.86ms, mfu -100.00%
+iter 50: loss 7.4548, time 164.31ms, mfu 33.32%
+iter 100: loss 7.4319, time 164.37ms, mfu 33.31%
+iter 150: loss 7.4123, time 164.30ms, mfu 33.31%
+iter 200: loss 7.3882, time 164.27ms, mfu 33.32%
+iter 250: loss 7.3911, time 163.75ms, mfu 33.33%
+iter 300: loss 7.4418, time 164.35ms, mfu 33.32%
+iter 350: loss 7.4105, time 164.27ms, mfu 33.32%
+iter 400: loss 7.3460, time 164.37ms, mfu 33.32%
+iter 450: loss 7.2341, time 164.42ms, mfu 33.32%
+step 500: train loss 7.1272, val loss 7.1076
+saving checkpoint to out-wikitext103-ar-permute
+iter 500: loss 7.0886, time 5951.69ms, mfu 30.08%
+iter 550: loss 6.7215, time 164.22ms, mfu 30.40%
+iter 600: loss 6.3723, time 164.99ms, mfu 30.68%
+iter 650: loss 6.0388, time 165.67ms, mfu 30.92%
+iter 700: loss 5.7919, time 164.77ms, mfu 31.15%
+iter 750: loss 5.7397, time 164.92ms, mfu 31.35%
+iter 800: loss 5.7175, time 165.26ms, mfu 31.53%
+iter 850: loss 5.5145, time 164.81ms, mfu 31.70%
+iter 900: loss 5.5132, time 165.43ms, mfu 31.84%
+iter 950: loss 5.3893, time 164.96ms, mfu 31.97%
+step 1000: train loss 5.3899, val loss 5.3622
+saving checkpoint to out-wikitext103-ar-permute
+iter 1000: loss 5.3763, time 6010.15ms, mfu 28.87%
+iter 1050: loss 5.3495, time 164.82ms, mfu 29.30%
+iter 1100: loss 5.4813, time 165.20ms, mfu 29.68%
+iter 1150: loss 5.2720, time 165.30ms, mfu 30.03%
+iter 1200: loss 5.1420, time 164.78ms, mfu 30.35%
+iter 1250: loss 5.2612, time 165.56ms, mfu 30.62%
+iter 1300: loss 5.1361, time 165.42ms, mfu 30.87%
+iter 1350: loss 5.0450, time 165.36ms, mfu 31.09%
+iter 1400: loss 4.9610, time 165.65ms, mfu 31.29%
+iter 1450: loss 5.1638, time 165.37ms, mfu 31.47%
+step 1500: train loss 5.0182, val loss 4.9878
+saving checkpoint to out-wikitext103-ar-permute
+iter 1500: loss 5.1011, time 5983.24ms, mfu 28.41%
+iter 1550: loss 4.9717, time 165.11ms, mfu 28.89%
+iter 1600: loss 4.9727, time 164.98ms, mfu 29.32%
+iter 1650: loss 4.9188, time 164.87ms, mfu 29.70%
+iter 1700: loss 4.7864, time 165.30ms, mfu 30.04%
+iter 1750: loss 4.8000, time 165.29ms, mfu 30.35%
+iter 1800: loss 4.9414, time 165.23ms, mfu 30.63%
+iter 1850: loss 4.9602, time 165.44ms, mfu 30.88%
+iter 1900: loss 4.7972, time 166.96ms, mfu 31.07%
+iter 1950: loss 4.9198, time 165.09ms, mfu 31.28%
+step 2000: train loss 4.7956, val loss 4.7600
+saving checkpoint to out-wikitext103-ar-permute
+iter 2000: loss 4.9350, time 6053.05ms, mfu 28.24%
+iter 2050: loss 4.8544, time 165.33ms, mfu 28.73%
+iter 2100: loss 4.7813, time 165.09ms, mfu 29.17%
+iter 2150: loss 4.8406, time 165.07ms, mfu 29.57%
+iter 2200: loss 4.5890, time 165.16ms, mfu 29.93%
+iter 2250: loss 4.7506, time 165.36ms, mfu 30.24%
+iter 2300: loss 4.8600, time 165.40ms, mfu 30.53%
+iter 2350: loss 4.6662, time 165.50ms, mfu 30.78%
+iter 2400: loss 4.7202, time 165.41ms, mfu 31.01%
+iter 2450: loss 4.5503, time 165.57ms, mfu 31.22%
+step 2500: train loss 4.6576, val loss 4.6208
+saving checkpoint to out-wikitext103-ar-permute
+iter 2500: loss 4.7659, time 6006.80ms, mfu 28.19%
+iter 2550: loss 4.6734, time 165.91ms, mfu 28.67%
+iter 2600: loss 4.4468, time 165.48ms, mfu 29.11%
+iter 2650: loss 4.5301, time 165.01ms, mfu 29.52%
+iter 2700: loss 4.6864, time 165.10ms, mfu 29.88%
+iter 2750: loss 4.5891, time 165.38ms, mfu 30.20%
+iter 2800: loss 4.5074, time 165.41ms, mfu 30.49%
+iter 2850: loss 4.5493, time 165.17ms, mfu 30.76%
+iter 2900: loss 4.7442, time 165.52ms, mfu 30.99%
+iter 2950: loss 4.4323, time 165.54ms, mfu 31.20%
+step 3000: train loss 4.5412, val loss 4.5302
+saving checkpoint to out-wikitext103-ar-permute
+iter 3000: loss 4.4516, time 6055.80ms, mfu 28.17%
+iter 3050: loss 4.6030, time 164.93ms, mfu 28.67%
+iter 3100: loss 4.4135, time 164.99ms, mfu 29.12%
+iter 3150: loss 4.4335, time 165.22ms, mfu 29.52%
+iter 3200: loss 4.5813, time 165.03ms, mfu 29.89%
+iter 3250: loss 4.5426, time 165.01ms, mfu 30.21%
+iter 3300: loss 4.6007, time 165.37ms, mfu 30.50%
+iter 3350: loss 4.5073, time 165.36ms, mfu 30.76%
+iter 3400: loss 4.4498, time 165.35ms, mfu 31.00%
+iter 3450: loss 4.3877, time 165.34ms, mfu 31.21%
+step 3500: train loss 4.4413, val loss 4.4364
+saving checkpoint to out-wikitext103-ar-permute
+iter 3500: loss 4.3285, time 6060.24ms, mfu 28.18%
+iter 3550: loss 4.3601, time 165.03ms, mfu 28.68%
+iter 3600: loss 4.4288, time 165.07ms, mfu 29.13%
+iter 3650: loss 4.4677, time 165.06ms, mfu 29.53%
+iter 3700: loss 4.3265, time 165.02ms, mfu 29.89%
+iter 3750: loss 4.3802, time 165.02ms, mfu 30.22%
+iter 3800: loss 4.3093, time 165.44ms, mfu 30.51%
+iter 3850: loss 4.4301, time 165.50ms, mfu 30.77%
+iter 3900: loss 4.3726, time 165.47ms, mfu 31.00%
+iter 3950: loss 4.4286, time 165.25ms, mfu 31.21%
+step 4000: train loss 4.3659, val loss 4.3724
+saving checkpoint to out-wikitext103-ar-permute
+iter 4000: loss 4.2893, time 6073.61ms, mfu 28.18%
+iter 4050: loss 4.2472, time 165.02ms, mfu 28.68%
+iter 4100: loss 4.3478, time 165.82ms, mfu 29.11%
+iter 4150: loss 4.3136, time 165.41ms, mfu 29.51%
+iter 4200: loss 4.3274, time 165.42ms, mfu 29.87%
+iter 4250: loss 4.2807, time 165.24ms, mfu 30.19%
+iter 4300: loss 4.3534, time 165.44ms, mfu 30.48%
+iter 4350: loss 4.3293, time 165.55ms, mfu 30.74%
+iter 4400: loss 4.3984, time 165.67ms, mfu 30.97%
+iter 4450: loss 4.4098, time 165.37ms, mfu 31.18%
+step 4500: train loss 4.3110, val loss 4.3272
+saving checkpoint to out-wikitext103-ar-permute
+iter 4500: loss 4.3722, time 6019.60ms, mfu 28.16%
+iter 4550: loss 4.2468, time 165.30ms, mfu 28.65%
+iter 4600: loss 4.2912, time 165.16ms, mfu 29.10%
+iter 4650: loss 4.0678, time 165.35ms, mfu 29.50%
+iter 4700: loss 4.3632, time 165.53ms, mfu 29.86%
+iter 4750: loss 4.0576, time 165.16ms, mfu 30.19%
+iter 4800: loss 4.2231, time 165.15ms, mfu 30.48%
+iter 4850: loss 4.1611, time 165.03ms, mfu 30.75%
+iter 4900: loss 4.3224, time 165.33ms, mfu 30.99%
+iter 4950: loss 4.2795, time 165.44ms, mfu 31.20%
+step 5000: train loss 4.2695, val loss 4.2822
+saving checkpoint to out-wikitext103-ar-permute
+iter 5000: loss 4.1941, time 6060.63ms, mfu 28.17%
+iter 5050: loss 3.9209, time 165.10ms, mfu 28.67%
+iter 5100: loss 4.2146, time 165.41ms, mfu 29.11%
+iter 5150: loss 4.1956, time 165.42ms, mfu 29.51%
+iter 5200: loss 4.2385, time 165.53ms, mfu 29.86%
+iter 5250: loss 4.3274, time 165.25ms, mfu 30.19%
+iter 5300: loss 4.3603, time 165.64ms, mfu 30.48%
+iter 5350: loss 4.0220, time 165.42ms, mfu 30.74%
+iter 5400: loss 4.3447, time 165.62ms, mfu 30.97%
+iter 5450: loss 4.2546, time 165.84ms, mfu 31.17%
+step 5500: train loss 4.2256, val loss 4.2412
+saving checkpoint to out-wikitext103-ar-permute
+iter 5500: loss 4.1980, time 6071.81ms, mfu 28.15%
+iter 5550: loss 4.2742, time 165.44ms, mfu 28.64%
+iter 5600: loss 4.2210, time 165.18ms, mfu 29.09%
+iter 5650: loss 4.2169, time 165.55ms, mfu 29.49%
+iter 5700: loss 4.1676, time 165.60ms, mfu 29.84%
+iter 5750: loss 4.2255, time 165.72ms, mfu 30.16%
+iter 5800: loss 4.1662, time 165.46ms, mfu 30.46%
+iter 5850: loss 4.1272, time 165.33ms, mfu 30.72%
+iter 5900: loss 4.2286, time 165.50ms, mfu 30.96%
+iter 5950: loss 4.1810, time 165.58ms, mfu 31.17%
+step 6000: train loss 4.2033, val loss 4.2269
+saving checkpoint to out-wikitext103-ar-permute
+iter 6000: loss 4.2176, time 5996.03ms, mfu 28.14%
+iter 6050: loss 4.2077, time 165.39ms, mfu 28.64%
+iter 6100: loss 4.1259, time 165.42ms, mfu 29.08%
+iter 6150: loss 4.3556, time 165.45ms, mfu 29.48%
+iter 6200: loss 4.0534, time 165.39ms, mfu 29.84%
+iter 6250: loss 4.1992, time 165.51ms, mfu 30.17%
+iter 6300: loss 4.3601, time 165.07ms, mfu 30.47%
+iter 6350: loss 4.2024, time 165.29ms, mfu 30.73%
+iter 6400: loss 4.2370, time 165.09ms, mfu 30.97%
+iter 6450: loss 4.2320, time 165.73ms, mfu 31.18%
+step 6500: train loss 4.1708, val loss 4.1979
+saving checkpoint to out-wikitext103-ar-permute
+iter 6500: loss 4.0598, time 6482.60ms, mfu 28.15%
+iter 6550: loss 4.2777, time 165.57ms, mfu 28.64%
+iter 6600: loss 4.1885, time 165.69ms, mfu 29.08%
+iter 6650: loss 4.2108, time 165.46ms, mfu 29.48%
+iter 6700: loss 4.1104, time 165.81ms, mfu 29.83%
+iter 6750: loss 4.1128, time 165.63ms, mfu 30.15%
+iter 6800: loss 4.2503, time 165.59ms, mfu 30.44%
+Traceback (most recent call last):
+  File "train.py", line 450, in <module>
+    scaler.scale(loss).backward()
+  File "/home/admin/anaconda3/envs/X1/lib/python3.8/site-packages/torch/_tensor.py", line 521, in backward
+    torch.autograd.backward(
+  File "/home/admin/anaconda3/envs/X1/lib/python3.8/site-packages/torch/autograd/__init__.py", line 289, in backward
+    _engine_run_backward(
+  File "/home/admin/anaconda3/envs/X1/lib/python3.8/site-packages/torch/autograd/graph.py", line 769, in _engine_run_backward
+    return Variable._execution_engine.run_backward(  # Calls into the C++ engine to run the backward pass
+KeyboardInterrupt
+Traceback (most recent call last):
+  File "train.py", line 450, in <module>
+    scaler.scale(loss).backward()
+  File "/home/admin/anaconda3/envs/X1/lib/python3.8/site-packages/torch/_tensor.py", line 521, in backward
+    torch.autograd.backward(
+  File "/home/admin/anaconda3/envs/X1/lib/python3.8/site-packages/torch/autograd/__init__.py", line 289, in backward
+    _engine_run_backward(
+  File "/home/admin/anaconda3/envs/X1/lib/python3.8/site-packages/torch/autograd/graph.py", line 769, in _engine_run_backward
+    return Variable._execution_engine.run_backward(  # Calls into the C++ engine to run the backward pass
+KeyboardInterrupt

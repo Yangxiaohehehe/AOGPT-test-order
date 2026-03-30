@@ -1,0 +1,65 @@
+W0321 19:40:24.830646 140620163991360 torch/fx/experimental/symbolic_shapes.py:4449] [0/0] indirect0 is not in var_ranges, defaulting to unknown range.
+W0321 19:40:24.833256 140620163991360 torch/fx/experimental/symbolic_shapes.py:4449] [0/0] indirect1 is not in var_ranges, defaulting to unknown range.
+W0321 19:40:24.853297 140620163991360 torch/fx/experimental/symbolic_shapes.py:4449] [0/0] indirect2 is not in var_ranges, defaulting to unknown range.
+step 0: train loss 10.8524, val loss 10.8525
+W0321 19:40:31.984451 140614865360448 torch/fx/experimental/symbolic_shapes.py:4449] [0/1] xindex is not in var_ranges, defaulting to unknown range.
+iter 0: loss 10.8524, time 9005.52ms, mfu -100.00%
+iter 50: loss 7.5796, time 63.18ms, mfu 13.73%
+iter 100: loss 6.5787, time 62.97ms, mfu 13.74%
+iter 150: loss 6.1350, time 62.75ms, mfu 13.75%
+iter 200: loss 5.9375, time 62.85ms, mfu 13.75%
+iter 250: loss 5.8133, time 62.63ms, mfu 13.76%
+iter 300: loss 5.5646, time 62.78ms, mfu 13.77%
+iter 350: loss 5.5239, time 62.37ms, mfu 13.78%
+iter 400: loss 5.4202, time 62.32ms, mfu 13.80%
+iter 450: loss 5.4192, time 62.39ms, mfu 13.81%
+step 500: train loss 5.2270, val loss 5.1949
+saving checkpoint to out-wikitext103-aogpt
+iter 500: loss 5.2095, time 1525.25ms, mfu 12.49%
+iter 550: loss 5.2316, time 62.84ms, mfu 12.62%
+iter 600: loss 5.1921, time 62.46ms, mfu 12.75%
+iter 650: loss 5.1979, time 62.77ms, mfu 12.85%
+iter 700: loss 5.1724, time 62.97ms, mfu 12.95%
+iter 750: loss 4.9039, time 62.37ms, mfu 13.04%
+iter 800: loss 5.0102, time 62.78ms, mfu 13.12%
+iter 850: loss 4.9244, time 62.76ms, mfu 13.19%
+iter 900: loss 4.8516, time 62.78ms, mfu 13.25%
+iter 950: loss 4.9092, time 62.45ms, mfu 13.32%
+step 1000: train loss 4.8233, val loss 4.8127
+saving checkpoint to out-wikitext103-aogpt
+iter 1000: loss 4.9252, time 1512.39ms, mfu 12.04%
+iter 1050: loss 4.7562, time 62.68ms, mfu 12.22%
+iter 1100: loss 4.8300, time 62.77ms, mfu 12.38%
+iter 1150: loss 4.7589, time 62.87ms, mfu 12.53%
+iter 1200: loss 4.7606, time 62.45ms, mfu 12.66%
+iter 1250: loss 4.6929, time 62.41ms, mfu 12.79%
+iter 1300: loss 4.5588, time 62.85ms, mfu 12.89%
+iter 1350: loss 4.6272, time 62.70ms, mfu 12.98%
+iter 1400: loss 4.7976, time 62.46ms, mfu 13.08%
+iter 1450: loss 4.8540, time 62.74ms, mfu 13.15%
+step 1500: train loss 4.6160, val loss 4.6257
+saving checkpoint to out-wikitext103-aogpt
+iter 1500: loss 4.7863, time 1512.41ms, mfu 11.89%
+iter 1550: loss 4.7699, time 62.64ms, mfu 12.09%
+iter 1600: loss 4.7485, time 62.70ms, mfu 12.26%
+iter 1650: loss 4.8239, time 62.86ms, mfu 12.42%
+iter 1700: loss 4.5713, time 62.71ms, mfu 12.56%
+iter 1750: loss 4.6536, time 62.90ms, mfu 12.68%
+iter 1800: loss 4.5915, time 62.72ms, mfu 12.80%
+iter 1850: loss 4.6707, time 62.68ms, mfu 12.90%
+iter 1900: loss 4.7888, time 62.68ms, mfu 13.00%
+iter 1950: loss 4.7161, time 62.61ms, mfu 13.08%
+step 2000: train loss 4.5145, val loss 4.5012
+saving checkpoint to out-wikitext103-aogpt
+iter 2000: loss 4.5133, time 1505.79ms, mfu 11.83%
+iter 2050: loss 4.6877, time 62.40ms, mfu 12.04%
+Traceback (most recent call last):
+  File "train_AR.py", line 315, in <module>
+    scaler.scale(loss).backward()
+  File "/home/admin/anaconda3/envs/X1/lib/python3.8/site-packages/torch/_tensor.py", line 521, in backward
+    torch.autograd.backward(
+  File "/home/admin/anaconda3/envs/X1/lib/python3.8/site-packages/torch/autograd/__init__.py", line 289, in backward
+    _engine_run_backward(
+  File "/home/admin/anaconda3/envs/X1/lib/python3.8/site-packages/torch/autograd/graph.py", line 769, in _engine_run_backward
+    return Variable._execution_engine.run_backward(  # Calls into the C++ engine to run the backward pass
+KeyboardInterrupt

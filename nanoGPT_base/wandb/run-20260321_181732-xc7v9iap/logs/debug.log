@@ -1,0 +1,34 @@
+2026-03-21 18:17:32,616 INFO    MainThread:216834 [wandb_setup.py:_flush():81] Current SDK version is 0.24.0
+2026-03-21 18:17:32,616 INFO    MainThread:216834 [wandb_setup.py:_flush():81] Configure stats pid to 216834
+2026-03-21 18:17:32,616 INFO    MainThread:216834 [wandb_setup.py:_flush():81] Loading settings from environment variables
+2026-03-21 18:17:32,616 INFO    MainThread:216834 [wandb_init.py:setup_run_log_directory():717] Logging user logs to /home/admin/ych/nano/nanoGPT/wandb/run-20260321_181732-xc7v9iap/logs/debug.log
+2026-03-21 18:17:32,616 INFO    MainThread:216834 [wandb_init.py:setup_run_log_directory():718] Logging internal logs to /home/admin/ych/nano/nanoGPT/wandb/run-20260321_181732-xc7v9iap/logs/debug-internal.log
+2026-03-21 18:17:32,616 INFO    MainThread:216834 [wandb_init.py:init():844] calling init triggers
+2026-03-21 18:17:32,616 INFO    MainThread:216834 [wandb_init.py:init():849] wandb.init called with sweep_config: {}
+config: {'out_dir': 'out-wikitext2-aogpt', 'eval_interval': 250, 'log_interval': 10, 'eval_iters': 200, 'eval_only': False, 'always_save_checkpoint': True, 'init_from': 'scratch', 'wandb_log': True, 'wandb_project': 'ao-gpt-experiments', 'wandb_run_name': 'Random-small-wikitext2', 'dataset': 'wikitext2', 'gradient_accumulation_steps': 1, 'batch_size': 64, 'block_size': 256, 'n_layer': 2, 'n_head': 4, 'n_embd': 128, 'dropout': 0.1, 'bias': False, 'learning_rate': 0.001, 'max_iters': 10000, 'weight_decay': 0.1, 'beta1': 0.9, 'beta2': 0.99, 'grad_clip': 1.0, 'decay_lr': True, 'warmup_iters': 200, 'lr_decay_iters': 10000, 'min_lr': 0.0001, 'backend': 'nccl', 'device': 'cuda', 'dtype': 'bfloat16', 'compile': True, '_wandb': {}}
+2026-03-21 18:17:32,616 INFO    MainThread:216834 [wandb_init.py:init():892] starting backend
+2026-03-21 18:17:32,846 INFO    MainThread:216834 [wandb_init.py:init():895] sending inform_init request
+2026-03-21 18:17:32,860 INFO    MainThread:216834 [wandb_init.py:init():903] backend started and connected
+2026-03-21 18:17:32,868 INFO    MainThread:216834 [wandb_init.py:init():973] updated telemetry
+2026-03-21 18:17:32,889 INFO    MainThread:216834 [wandb_init.py:init():997] communicating run to backend with 90.0 second timeout
+2026-03-21 18:17:34,384 INFO    MainThread:216834 [wandb_init.py:init():1044] starting run threads in backend
+2026-03-21 18:17:34,433 INFO    MainThread:216834 [wandb_run.py:_console_start():2529] atexit reg
+2026-03-21 18:17:34,433 INFO    MainThread:216834 [wandb_run.py:_redirect():2377] redirect: wrap_raw
+2026-03-21 18:17:34,433 INFO    MainThread:216834 [wandb_run.py:_redirect():2446] Wrapping output streams.
+2026-03-21 18:17:34,433 INFO    MainThread:216834 [wandb_run.py:_redirect():2469] Redirects installed.
+2026-03-21 18:17:34,435 INFO    MainThread:216834 [wandb_init.py:init():1084] run started, returning control to user process
+2026-03-21 18:18:42,542 INFO    wandb-AsyncioManager-main:216834 [service_client.py:_forward_responses():80] Reached EOF.
+2026-03-21 18:18:42,543 INFO    wandb-AsyncioManager-main:216834 [mailbox.py:close():137] Closing mailbox, abandoning 1 handles.
+2026-03-21 18:18:43,682 ERROR   wandb-AsyncioManager-main:216834 [asyncio_manager.py:fn_wrap_exceptions():183] Uncaught exception in run_soon callback.
+Traceback (most recent call last):
+  File "/home/admin/anaconda3/envs/X1/lib/python3.8/site-packages/wandb/sdk/lib/asyncio_manager.py", line 181, in fn_wrap_exceptions
+    await fn()
+  File "/home/admin/anaconda3/envs/X1/lib/python3.8/site-packages/wandb/sdk/lib/service/service_client.py", line 38, in publish
+    await self._send_server_request(request)
+  File "/home/admin/anaconda3/envs/X1/lib/python3.8/site-packages/wandb/sdk/lib/service/service_client.py", line 64, in _send_server_request
+    await self._writer.drain()
+  File "/home/admin/anaconda3/envs/X1/lib/python3.8/asyncio/streams.py", line 387, in drain
+    await self._protocol._drain_helper()
+  File "/home/admin/anaconda3/envs/X1/lib/python3.8/asyncio/streams.py", line 190, in _drain_helper
+    raise ConnectionResetError('Connection lost')
+ConnectionResetError: Connection lost

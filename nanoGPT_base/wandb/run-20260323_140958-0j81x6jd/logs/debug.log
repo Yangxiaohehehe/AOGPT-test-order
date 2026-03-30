@@ -1,0 +1,21 @@
+2026-03-23 14:09:58,366 INFO    MainThread:1076340 [wandb_setup.py:_flush():81] Current SDK version is 0.24.0
+2026-03-23 14:09:58,366 INFO    MainThread:1076340 [wandb_setup.py:_flush():81] Configure stats pid to 1076340
+2026-03-23 14:09:58,366 INFO    MainThread:1076340 [wandb_setup.py:_flush():81] Loading settings from environment variables
+2026-03-23 14:09:58,366 INFO    MainThread:1076340 [wandb_init.py:setup_run_log_directory():717] Logging user logs to /home/admin/ych/nano/nanoGPT/wandb/run-20260323_140958-0j81x6jd/logs/debug.log
+2026-03-23 14:09:58,366 INFO    MainThread:1076340 [wandb_init.py:setup_run_log_directory():718] Logging internal logs to /home/admin/ych/nano/nanoGPT/wandb/run-20260323_140958-0j81x6jd/logs/debug-internal.log
+2026-03-23 14:09:58,366 INFO    MainThread:1076340 [wandb_init.py:init():844] calling init triggers
+2026-03-23 14:09:58,366 INFO    MainThread:1076340 [wandb_init.py:init():849] wandb.init called with sweep_config: {}
+config: {'out_dir': 'results/wikitext103-rerun-128-20260323/ar', 'eval_interval': 500, 'log_interval': 50, 'eval_iters': 200, 'eval_only': False, 'always_save_checkpoint': True, 'init_from': 'scratch', 'wandb_log': True, 'wandb_project': 'ao-gpt-experiments-128', 'wandb_run_name': 'wikitext103-ar-b128-rerun', 'dataset': 'wikitext103', 'permute_data': False, 'permute_seed': 42, 'gradient_accumulation_steps': 4, 'batch_size': 64, 'block_size': 128, 'model_type': 'aogpt', 'aogpt_train_mode': 'AR', 'main_eval_mode': 'AR', 'generalization_eval_mode': '', 'n_layer': 2, 'n_head': 4, 'n_embd': 128, 'dropout': 0, 'bias': False, 'learning_rate': 0.0006, 'max_iters': 7000, 'weight_decay': 0.1, 'beta1': 0.9, 'beta2': 0.99, 'grad_clip': 1.0, 'decay_lr': True, 'warmup_iters': 0, 'lr_decay_iters': 7000, 'min_lr': 6e-05, 'backend': 'nccl', 'device': 'cuda', 'dtype': 'bfloat16', 'compile': True, 'val_token_loss_log': True, 'val_token_loss_batch_size': 8, 'val_token_loss_seed': 12345, '_wandb': {}}
+2026-03-23 14:09:58,366 INFO    MainThread:1076340 [wandb_init.py:init():892] starting backend
+2026-03-23 14:09:58,620 INFO    MainThread:1076340 [wandb_init.py:init():895] sending inform_init request
+2026-03-23 14:09:58,633 INFO    MainThread:1076340 [wandb_init.py:init():903] backend started and connected
+2026-03-23 14:09:58,642 INFO    MainThread:1076340 [wandb_init.py:init():973] updated telemetry
+2026-03-23 14:09:58,663 INFO    MainThread:1076340 [wandb_init.py:init():997] communicating run to backend with 90.0 second timeout
+2026-03-23 14:09:59,733 INFO    MainThread:1076340 [wandb_init.py:init():1044] starting run threads in backend
+2026-03-23 14:09:59,784 INFO    MainThread:1076340 [wandb_run.py:_console_start():2529] atexit reg
+2026-03-23 14:09:59,784 INFO    MainThread:1076340 [wandb_run.py:_redirect():2377] redirect: wrap_raw
+2026-03-23 14:09:59,784 INFO    MainThread:1076340 [wandb_run.py:_redirect():2446] Wrapping output streams.
+2026-03-23 14:09:59,784 INFO    MainThread:1076340 [wandb_run.py:_redirect():2469] Redirects installed.
+2026-03-23 14:09:59,786 INFO    MainThread:1076340 [wandb_init.py:init():1084] run started, returning control to user process
+2026-03-23 14:23:22,027 INFO    wandb-AsyncioManager-main:1076340 [service_client.py:_forward_responses():80] Reached EOF.
+2026-03-23 14:23:22,027 INFO    wandb-AsyncioManager-main:1076340 [mailbox.py:close():137] Closing mailbox, abandoning 1 handles.

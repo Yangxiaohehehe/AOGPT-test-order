@@ -1,0 +1,10 @@
+W0321 20:12:23.715262 140208268052288 torch/fx/experimental/symbolic_shapes.py:4449] [0/0] indirect0 is not in var_ranges, defaulting to unknown range.
+W0321 20:12:23.717877 140208268052288 torch/fx/experimental/symbolic_shapes.py:4449] [0/0] indirect1 is not in var_ranges, defaulting to unknown range.
+W0321 20:12:23.737867 140208268052288 torch/fx/experimental/symbolic_shapes.py:4449] [0/0] indirect2 is not in var_ranges, defaulting to unknown range.
+W0321 20:12:25.489237 140208268052288 torch/fx/experimental/symbolic_shapes.py:4449] [0/1] indirect0 is not in var_ranges, defaulting to unknown range.
+W0321 20:12:25.491519 140208268052288 torch/fx/experimental/symbolic_shapes.py:4449] [0/1] indirect1 is not in var_ranges, defaulting to unknown range.
+W0321 20:12:25.508801 140208268052288 torch/fx/experimental/symbolic_shapes.py:4449] [0/1] indirect2 is not in var_ranges, defaulting to unknown range.
+Traceback (most recent call last):
+  File "train_Random.py", line 287, in <module>
+    print(f"step {iter_num}: train loss {losses['train']:.4f}, val loss {losses['val']:.4f}") # 🚨 删掉这一行！
+KeyError: 'train'

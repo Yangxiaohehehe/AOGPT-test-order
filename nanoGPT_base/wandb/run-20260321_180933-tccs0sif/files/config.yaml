@@ -1,0 +1,123 @@
+_wandb:
+    value:
+        cli_version: 0.24.0
+        e:
+            fgvy5av2lczb9kc0nkaa6lmqolihcq7a:
+                args:
+                    - config/train_wikitext2_aogpt.py
+                codePath: train.py
+                codePathLocal: train.py
+                cpu_count: 16
+                cpu_count_logical: 32
+                cudaVersion: "12.4"
+                disk:
+                    /:
+                        total: "1967317549056"
+                        used: "1238807830528"
+                email: chenheyang15@gmail.com
+                executable: /home/admin/anaconda3/envs/X1/bin/python
+                git:
+                    commit: 3adf61e154c3fe3fca428ad6bc3818b27a3b8291
+                    remote: https://github.com/karpathy/nanoGPT.git
+                gpu: NVIDIA GeForce RTX 4090
+                gpu_count: 2
+                gpu_nvidia:
+                    - architecture: Ada
+                      cudaCores: 16384
+                      memoryTotal: "25757220864"
+                      name: NVIDIA GeForce RTX 4090
+                      uuid: GPU-4b76a00a-502c-b520-7ef6-1ed4619b8c7f
+                    - architecture: Ada
+                      cudaCores: 16384
+                      memoryTotal: "25757220864"
+                      name: NVIDIA GeForce RTX 4090
+                      uuid: GPU-d7d73df7-967a-27c4-8dbb-4be0727b1240
+                host: sds4090
+                memory:
+                    total: "32732332032"
+                os: Linux-6.5.0-18-generic-x86_64-with-glibc2.10
+                program: train.py
+                python: CPython 3.8.5
+                root: /home/admin/ych/nano/nanoGPT
+                startedAt: "2026-03-21T10:09:33.493985Z"
+                writerId: fgvy5av2lczb9kc0nkaa6lmqolihcq7a
+        m: []
+        python_version: 3.8.5
+        t:
+            "1":
+                - 1
+            "2":
+                - 1
+            "3":
+                - 13
+                - 16
+            "4": 3.8.5
+            "5": 0.24.0
+            "12": 0.24.0
+            "13": linux-x86_64
+always_save_checkpoint:
+    value: true
+backend:
+    value: nccl
+batch_size:
+    value: 64
+beta1:
+    value: 0.9
+beta2:
+    value: 0.99
+bias:
+    value: false
+block_size:
+    value: 256
+compile:
+    value: true
+dataset:
+    value: wikitext2
+decay_lr:
+    value: true
+device:
+    value: cuda
+dropout:
+    value: 0.1
+dtype:
+    value: bfloat16
+eval_interval:
+    value: 250
+eval_iters:
+    value: 200
+eval_only:
+    value: false
+grad_clip:
+    value: 1
+gradient_accumulation_steps:
+    value: 1
+init_from:
+    value: scratch
+learning_rate:
+    value: 0.001
+log_interval:
+    value: 10
+lr_decay_iters:
+    value: 10000
+max_iters:
+    value: 10000
+min_lr:
+    value: 0.0001
+n_embd:
+    value: 128
+n_head:
+    value: 4
+n_layer:
+    value: 2
+out_dir:
+    value: out-wikitext2-aogpt
+wandb_log:
+    value: true
+wandb_project:
+    value: ao-gpt-experiments
+wandb_run_name:
+    value: Random-small-wikitext2
+warmup_iters:
+    value: 200
+weight_decay:
+    value: 0.1

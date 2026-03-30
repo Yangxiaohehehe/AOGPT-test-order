@@ -1,0 +1,124 @@
+step 0: train loss 10.8383, val loss 10.8375
+iter 0: loss 10.8413, time 4467.94ms, mfu -100.00%
+iter 50: loss 7.6398, time 53.08ms, mfu 8.27%
+iter 100: loss 7.4297, time 53.27ms, mfu 8.26%
+iter 150: loss 7.4557, time 53.07ms, mfu 8.26%
+iter 200: loss 7.3632, time 52.97ms, mfu 8.27%
+iter 250: loss 7.3829, time 53.09ms, mfu 8.27%
+iter 300: loss 7.4145, time 53.35ms, mfu 8.26%
+iter 350: loss 7.3496, time 53.25ms, mfu 8.26%
+iter 400: loss 7.4045, time 53.07ms, mfu 8.26%
+iter 450: loss 7.3464, time 52.78ms, mfu 8.27%
+step 500: train loss 7.3309, val loss 7.3113
+saving checkpoint to out-wikitext103-aogpt
+iter 500: loss 7.3932, time 1403.19ms, mfu 7.47%
+iter 550: loss 7.3126, time 53.02ms, mfu 7.55%
+iter 600: loss 7.3150, time 53.53ms, mfu 7.62%
+iter 650: loss 7.3168, time 53.16ms, mfu 7.68%
+iter 700: loss 7.2413, time 53.13ms, mfu 7.74%
+iter 750: loss 7.1895, time 53.18ms, mfu 7.79%
+iter 800: loss 7.2326, time 53.47ms, mfu 7.83%
+iter 850: loss 7.1626, time 53.18ms, mfu 7.87%
+iter 900: loss 7.1891, time 53.46ms, mfu 7.91%
+iter 950: loss 7.2009, time 53.11ms, mfu 7.94%
+step 1000: train loss 7.1313, val loss 7.1110
+saving checkpoint to out-wikitext103-aogpt
+iter 1000: loss 7.1798, time 1395.21ms, mfu 7.18%
+iter 1050: loss 7.1370, time 53.23ms, mfu 7.29%
+iter 1100: loss 7.1395, time 53.19ms, mfu 7.38%
+iter 1150: loss 7.1131, time 52.84ms, mfu 7.47%
+iter 1200: loss 7.0521, time 53.34ms, mfu 7.55%
+iter 1250: loss 7.0631, time 53.02ms, mfu 7.62%
+iter 1300: loss 7.1288, time 52.98ms, mfu 7.69%
+iter 1350: loss 7.0338, time 53.10ms, mfu 7.75%
+iter 1400: loss 7.1495, time 53.01ms, mfu 7.80%
+iter 1450: loss 7.0384, time 53.11ms, mfu 7.85%
+step 1500: train loss 7.0317, val loss 7.0111
+saving checkpoint to out-wikitext103-aogpt
+iter 1500: loss 7.0002, time 1407.12ms, mfu 7.09%
+iter 1550: loss 7.0045, time 53.03ms, mfu 7.21%
+iter 1600: loss 6.9208, time 53.08ms, mfu 7.32%
+iter 1650: loss 6.9919, time 53.04ms, mfu 7.41%
+iter 1700: loss 7.0117, time 53.02ms, mfu 7.50%
+iter 1750: loss 7.0514, time 53.34ms, mfu 7.57%
+iter 1800: loss 6.9839, time 53.15ms, mfu 7.64%
+iter 1850: loss 6.9968, time 52.78ms, mfu 7.71%
+iter 1900: loss 6.9525, time 53.23ms, mfu 7.76%
+iter 1950: loss 6.9778, time 53.11ms, mfu 7.81%
+step 2000: train loss 6.9690, val loss 6.9570
+saving checkpoint to out-wikitext103-aogpt
+iter 2000: loss 7.0015, time 1401.42ms, mfu 7.06%
+iter 2050: loss 7.0097, time 52.99ms, mfu 7.18%
+iter 2100: loss 6.9696, time 53.19ms, mfu 7.29%
+iter 2150: loss 7.0571, time 53.19ms, mfu 7.39%
+iter 2200: loss 7.0646, time 52.98ms, mfu 7.48%
+iter 2250: loss 6.8836, time 53.05ms, mfu 7.56%
+iter 2300: loss 7.0112, time 53.33ms, mfu 7.62%
+iter 2350: loss 6.9997, time 53.12ms, mfu 7.69%
+iter 2400: loss 6.9836, time 53.35ms, mfu 7.74%
+iter 2450: loss 7.0378, time 53.05ms, mfu 7.79%
+step 2500: train loss 6.9400, val loss 6.9247
+saving checkpoint to out-wikitext103-aogpt
+iter 2500: loss 7.0057, time 1400.65ms, mfu 7.05%
+iter 2550: loss 6.8966, time 53.19ms, mfu 7.17%
+iter 2600: loss 6.8742, time 53.10ms, mfu 7.28%
+iter 2650: loss 6.9530, time 53.04ms, mfu 7.38%
+iter 2700: loss 6.9259, time 53.12ms, mfu 7.46%
+iter 2750: loss 6.9719, time 52.93ms, mfu 7.55%
+iter 2800: loss 6.8807, time 53.42ms, mfu 7.61%
+iter 2850: loss 6.9136, time 53.17ms, mfu 7.68%
+iter 2900: loss 7.0469, time 53.21ms, mfu 7.73%
+iter 2950: loss 6.8885, time 53.19ms, mfu 7.79%
+step 3000: train loss 6.9274, val loss 6.9045
+saving checkpoint to out-wikitext103-aogpt
+iter 3000: loss 6.8288, time 1398.69ms, mfu 7.04%
+iter 3050: loss 6.8821, time 52.90ms, mfu 7.16%
+iter 3100: loss 6.8354, time 52.86ms, mfu 7.28%
+iter 3150: loss 7.0208, time 52.76ms, mfu 7.38%
+iter 3200: loss 7.0412, time 53.25ms, mfu 7.47%
+iter 3250: loss 6.8883, time 53.03ms, mfu 7.55%
+iter 3300: loss 6.9142, time 53.13ms, mfu 7.62%
+iter 3350: loss 7.0054, time 53.08ms, mfu 7.68%
+iter 3400: loss 6.9537, time 53.07ms, mfu 7.74%
+iter 3450: loss 6.9463, time 53.30ms, mfu 7.79%
+step 3500: train loss 6.8914, val loss 6.8862
+saving checkpoint to out-wikitext103-aogpt
+iter 3500: loss 6.9063, time 1405.25ms, mfu 7.04%
+iter 3550: loss 6.9877, time 53.14ms, mfu 7.17%
+iter 3600: loss 6.9999, time 53.08ms, mfu 7.28%
+iter 3650: loss 6.9994, time 53.00ms, mfu 7.38%
+iter 3700: loss 6.8661, time 53.25ms, mfu 7.46%
+iter 3750: loss 6.9906, time 53.47ms, mfu 7.54%
+iter 3800: loss 7.0084, time 53.36ms, mfu 7.61%
+iter 3850: loss 6.8528, time 53.46ms, mfu 7.67%
+iter 3900: loss 6.9294, time 52.97ms, mfu 7.73%
+iter 3950: loss 6.9575, time 53.09ms, mfu 7.78%
+step 4000: train loss 6.8894, val loss 6.8840
+saving checkpoint to out-wikitext103-aogpt
+iter 4000: loss 6.9699, time 1414.79ms, mfu 7.03%
+iter 4050: loss 6.8907, time 53.34ms, mfu 7.15%
+iter 4100: loss 6.8623, time 53.06ms, mfu 7.27%
+iter 4150: loss 6.9538, time 53.18ms, mfu 7.36%
+iter 4200: loss 6.8518, time 53.15ms, mfu 7.45%
+iter 4250: loss 6.8989, time 53.30ms, mfu 7.53%
+iter 4300: loss 6.8302, time 52.99ms, mfu 7.61%
+iter 4350: loss 6.9355, time 53.24ms, mfu 7.67%
+iter 4400: loss 6.8040, time 52.96ms, mfu 7.73%
+iter 4450: loss 6.8237, time 53.14ms, mfu 7.78%
+step 4500: train loss 6.8878, val loss 6.8764
+saving checkpoint to out-wikitext103-aogpt
+iter 4500: loss 6.8038, time 1396.57ms, mfu 7.04%
+iter 4550: loss 6.9420, time 53.21ms, mfu 7.16%
+iter 4600: loss 6.9144, time 52.98ms, mfu 7.27%
+iter 4650: loss 6.8267, time 53.02ms, mfu 7.37%
+iter 4700: loss 6.9165, time 52.97ms, mfu 7.46%
+Traceback (most recent call last):
+  File "train_ori.py", line 315, in <module>
+    scaler.scale(loss).backward()
+  File "/home/admin/anaconda3/envs/X1/lib/python3.8/site-packages/torch/_tensor.py", line 521, in backward
+    torch.autograd.backward(
+  File "/home/admin/anaconda3/envs/X1/lib/python3.8/site-packages/torch/autograd/__init__.py", line 289, in backward
+    _engine_run_backward(
+  File "/home/admin/anaconda3/envs/X1/lib/python3.8/site-packages/torch/autograd/graph.py", line 769, in _engine_run_backward
+    return Variable._execution_engine.run_backward(  # Calls into the C++ engine to run the backward pass
+KeyboardInterrupt

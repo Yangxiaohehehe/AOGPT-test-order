@@ -1,0 +1,14 @@
+{"time":"2026-03-22T14:14:44.67931687+08:00","level":"INFO","msg":"stream: starting","core version":"0.24.0"}
+{"time":"2026-03-22T14:14:45.74643112+08:00","level":"INFO","msg":"stream: created new stream","id":"e0k1id7i"}
+{"time":"2026-03-22T14:14:45.746502303+08:00","level":"INFO","msg":"handler: started","stream_id":"e0k1id7i"}
+{"time":"2026-03-22T14:14:45.746612339+08:00","level":"INFO","msg":"stream: started","id":"e0k1id7i"}
+{"time":"2026-03-22T14:14:45.746630894+08:00","level":"INFO","msg":"sender: started","stream_id":"e0k1id7i"}
+{"time":"2026-03-22T14:14:45.746634381+08:00","level":"INFO","msg":"writer: started","stream_id":"e0k1id7i"}
+{"time":"2026-03-22T14:31:57.934029059+08:00","level":"INFO","msg":"stream: closing","id":"e0k1id7i"}
+{"time":"2026-03-22T14:32:06.721833245+08:00","level":"INFO","msg":"fileTransfer: Close: file transfer manager closed"}
+{"time":"2026-03-22T14:34:17.772559283+08:00","level":"INFO","msg":"api: retrying error","error":"Post \"https://api.wandb.ai/files/chenheyang15/ao-gpt-experiments-128/e0k1id7i/file_stream\": context deadline exceeded"}
+{"time":"2026-03-22T14:37:20.270120595+08:00","level":"INFO","msg":"api: retrying error","error":"Post \"https://api.wandb.ai/files/chenheyang15/ao-gpt-experiments-128/e0k1id7i/file_stream\": context deadline exceeded"}
+{"time":"2026-03-22T14:40:24.983182437+08:00","level":"INFO","msg":"api: retrying error","error":"Post \"https://api.wandb.ai/files/chenheyang15/ao-gpt-experiments-128/e0k1id7i/file_stream\": context deadline exceeded"}
+{"time":"2026-03-22T14:41:18.732547787+08:00","level":"INFO","msg":"handler: closed","stream_id":"e0k1id7i"}
+{"time":"2026-03-22T14:41:18.732734186+08:00","level":"INFO","msg":"sender: closed","stream_id":"e0k1id7i"}
+{"time":"2026-03-22T14:41:18.732743524+08:00","level":"INFO","msg":"stream: closed","id":"e0k1id7i"}

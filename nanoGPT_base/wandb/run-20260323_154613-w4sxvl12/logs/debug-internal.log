@@ -1,0 +1,7 @@
+{"time":"2026-03-23T15:46:13.573273356+08:00","level":"INFO","msg":"stream: starting","core version":"0.24.0"}
+{"time":"2026-03-23T15:46:14.845121042+08:00","level":"INFO","msg":"stream: created new stream","id":"w4sxvl12"}
+{"time":"2026-03-23T15:46:14.845165405+08:00","level":"INFO","msg":"handler: started","stream_id":"w4sxvl12"}
+{"time":"2026-03-23T15:46:14.845259191+08:00","level":"INFO","msg":"stream: started","id":"w4sxvl12"}
+{"time":"2026-03-23T15:46:14.845265573+08:00","level":"INFO","msg":"writer: started","stream_id":"w4sxvl12"}
+{"time":"2026-03-23T15:46:14.845501085+08:00","level":"INFO","msg":"sender: started","stream_id":"w4sxvl12"}
+{"time":"2026-03-23T15:46:23.25031297+08:00","level":"INFO","msg":"stream: closing","id":"w4sxvl12"}

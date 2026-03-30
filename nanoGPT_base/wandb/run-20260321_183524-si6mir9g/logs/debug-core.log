@@ -1,0 +1,6 @@
+{"time":"2026-03-21T18:35:25.027977432+08:00","level":"INFO","msg":"main: starting server","port-filename":"/tmp/tmpz0q7tflr/port-226834.txt","pid":226834,"log-level":0,"disable-analytics":false,"shutdown-on-parent-exit":false,"enable-dcgm-profiling":false}
+{"time":"2026-03-21T18:35:25.028246988+08:00","level":"INFO","msg":"server: will exit if parent process dies","ppid":226834}
+{"time":"2026-03-21T18:35:25.028249913+08:00","level":"INFO","msg":"server: accepting connections","addr":{"Name":"/tmp/wandb-226834-227030-2997898987/socket","Net":"unix"}}
+{"time":"2026-03-21T18:35:25.221904154+08:00","level":"INFO","msg":"connection: ManageConnectionData: new connection created","id":"1(@)"}
+{"time":"2026-03-21T18:35:25.236877113+08:00","level":"INFO","msg":"handleInformInit: received","streamId":"si6mir9g","id":"1(@)"}
+{"time":"2026-03-21T18:35:32.862090498+08:00","level":"INFO","msg":"server: parent process exited, terminating service process"}

@@ -1,0 +1,111 @@
+W0323 15:46:18.695296 140465549035328 torch/fx/experimental/symbolic_shapes.py:4449] [0/0] indirect0 is not in var_ranges, defaulting to unknown range.
+W0323 15:46:18.698052 140465549035328 torch/fx/experimental/symbolic_shapes.py:4449] [0/0] indirect1 is not in var_ranges, defaulting to unknown range.
+W0323 15:46:18.724146 140465549035328 torch/fx/experimental/symbolic_shapes.py:4449] [0/0] indirect2 is not in var_ranges, defaulting to unknown range.
+Traceback (most recent call last):
+  File "train.py", line 383, in <module>
+    losses = estimate_loss()
+  File "/home/admin/anaconda3/envs/X1/lib/python3.8/site-packages/torch/utils/_contextlib.py", line 116, in decorate_context
+    return func(*args, **kwargs)
+  File "train.py", line 289, in estimate_loss
+    logits, loss = model(X, mode=main_eval_mode)
+  File "/home/admin/anaconda3/envs/X1/lib/python3.8/site-packages/torch/nn/modules/module.py", line 1553, in _wrapped_call_impl
+    return self._call_impl(*args, **kwargs)
+  File "/home/admin/anaconda3/envs/X1/lib/python3.8/site-packages/torch/nn/modules/module.py", line 1562, in _call_impl
+    return forward_call(*args, **kwargs)
+  File "/home/admin/anaconda3/envs/X1/lib/python3.8/site-packages/torch/_dynamo/eval_frame.py", line 433, in _fn
+    return fn(*args, **kwargs)
+  File "/home/admin/anaconda3/envs/X1/lib/python3.8/site-packages/torch/nn/modules/module.py", line 1553, in _wrapped_call_impl
+    return self._call_impl(*args, **kwargs)
+  File "/home/admin/anaconda3/envs/X1/lib/python3.8/site-packages/torch/nn/modules/module.py", line 1562, in _call_impl
+    return forward_call(*args, **kwargs)
+  File "/home/admin/ych/nano/nanoGPT/AOGPT.py", line 249, in forward
+    def forward(self, idx, mode='Random', orders=None, random_ratio=None):
+  File "/home/admin/anaconda3/envs/X1/lib/python3.8/site-packages/torch/_dynamo/eval_frame.py", line 600, in _fn
+    return fn(*args, **kwargs)
+  File "/home/admin/anaconda3/envs/X1/lib/python3.8/site-packages/torch/_functorch/aot_autograd.py", line 987, in forward
+    return compiled_fn(full_args)
+  File "/home/admin/anaconda3/envs/X1/lib/python3.8/site-packages/torch/_functorch/_aot_autograd/runtime_wrappers.py", line 217, in runtime_wrapper
+    all_outs = call_func_at_runtime_with_args(
+  File "/home/admin/anaconda3/envs/X1/lib/python3.8/site-packages/torch/_functorch/_aot_autograd/utils.py", line 120, in call_func_at_runtime_with_args
+    out = normalize_as_list(f(args))
+  File "/home/admin/anaconda3/envs/X1/lib/python3.8/site-packages/torch/_functorch/_aot_autograd/runtime_wrappers.py", line 451, in wrapper
+    return compiled_fn(runtime_args)
+  File "/home/admin/anaconda3/envs/X1/lib/python3.8/site-packages/torch/_inductor/codecache.py", line 1131, in __call__
+    return self.current_callable(inputs)
+  File "/home/admin/anaconda3/envs/X1/lib/python3.8/site-packages/torch/_inductor/compile_fx.py", line 944, in run
+    return model(new_inputs)
+  File "/tmp/torchinductor_admin/3d/c3dpvcc33xtlonbfpyx4jiljprfm42i7ig7v5555fqs5ahhsjvud.py", line 1551, in call
+    triton_red_fused__to_copy_add_mean_mul_pow_rsqrt_8.run(buf68, buf67, arg30_1, buf87, arg3_1, buf90, 16448, 576, grid=grid(16448), stream=stream0)
+  File "/home/admin/anaconda3/envs/X1/lib/python3.8/site-packages/torch/_inductor/runtime/triton_heuristics.py", line 820, in run
+    self.autotune_to_one_config(*args, grid=grid, **kwargs)
+  File "/home/admin/anaconda3/envs/X1/lib/python3.8/site-packages/torch/_inductor/runtime/triton_heuristics.py", line 718, in autotune_to_one_config
+    timings = self.benchmark_all_configs(*args, **kwargs)
+  File "/home/admin/anaconda3/envs/X1/lib/python3.8/site-packages/torch/_dynamo/utils.py", line 231, in time_wrapper
+    r = func(*args, **kwargs)
+  File "/home/admin/anaconda3/envs/X1/lib/python3.8/site-packages/torch/_inductor/runtime/triton_heuristics.py", line 693, in benchmark_all_configs
+    timings = {
+  File "/home/admin/anaconda3/envs/X1/lib/python3.8/site-packages/torch/_inductor/runtime/triton_heuristics.py", line 694, in <dictcomp>
+    launcher: self.bench(launcher, *args, **kwargs)
+  File "/home/admin/anaconda3/envs/X1/lib/python3.8/site-packages/torch/_inductor/runtime/triton_heuristics.py", line 665, in bench
+    return do_bench_gpu(kernel_call, rep=40, fast_flush=True)
+  File "/home/admin/anaconda3/envs/X1/lib/python3.8/site-packages/torch/_inductor/runtime/runtime_utils.py", line 113, in do_bench_gpu
+    return triton_do_bench(*args, **kwargs)[0]
+  File "/home/admin/anaconda3/envs/X1/lib/python3.8/site-packages/triton/testing.py", line 148, in do_bench
+    torch.cuda.synchronize()
+  File "/home/admin/anaconda3/envs/X1/lib/python3.8/site-packages/torch/cuda/__init__.py", line 892, in synchronize
+    return torch._C._cuda_synchronize()
+KeyboardInterrupt
+Traceback (most recent call last):
+  File "train.py", line 383, in <module>
+    losses = estimate_loss()
+  File "/home/admin/anaconda3/envs/X1/lib/python3.8/site-packages/torch/utils/_contextlib.py", line 116, in decorate_context
+    return func(*args, **kwargs)
+  File "train.py", line 289, in estimate_loss
+    logits, loss = model(X, mode=main_eval_mode)
+  File "/home/admin/anaconda3/envs/X1/lib/python3.8/site-packages/torch/nn/modules/module.py", line 1553, in _wrapped_call_impl
+    return self._call_impl(*args, **kwargs)
+  File "/home/admin/anaconda3/envs/X1/lib/python3.8/site-packages/torch/nn/modules/module.py", line 1562, in _call_impl
+    return forward_call(*args, **kwargs)
+  File "/home/admin/anaconda3/envs/X1/lib/python3.8/site-packages/torch/_dynamo/eval_frame.py", line 433, in _fn
+    return fn(*args, **kwargs)
+  File "/home/admin/anaconda3/envs/X1/lib/python3.8/site-packages/torch/nn/modules/module.py", line 1553, in _wrapped_call_impl
+    return self._call_impl(*args, **kwargs)
+  File "/home/admin/anaconda3/envs/X1/lib/python3.8/site-packages/torch/nn/modules/module.py", line 1562, in _call_impl
+    return forward_call(*args, **kwargs)
+  File "/home/admin/ych/nano/nanoGPT/AOGPT.py", line 249, in forward
+    def forward(self, idx, mode='Random', orders=None, random_ratio=None):
+  File "/home/admin/anaconda3/envs/X1/lib/python3.8/site-packages/torch/_dynamo/eval_frame.py", line 600, in _fn
+    return fn(*args, **kwargs)
+  File "/home/admin/anaconda3/envs/X1/lib/python3.8/site-packages/torch/_functorch/aot_autograd.py", line 987, in forward
+    return compiled_fn(full_args)
+  File "/home/admin/anaconda3/envs/X1/lib/python3.8/site-packages/torch/_functorch/_aot_autograd/runtime_wrappers.py", line 217, in runtime_wrapper
+    all_outs = call_func_at_runtime_with_args(
+  File "/home/admin/anaconda3/envs/X1/lib/python3.8/site-packages/torch/_functorch/_aot_autograd/utils.py", line 120, in call_func_at_runtime_with_args
+    out = normalize_as_list(f(args))
+  File "/home/admin/anaconda3/envs/X1/lib/python3.8/site-packages/torch/_functorch/_aot_autograd/runtime_wrappers.py", line 451, in wrapper
+    return compiled_fn(runtime_args)
+  File "/home/admin/anaconda3/envs/X1/lib/python3.8/site-packages/torch/_inductor/codecache.py", line 1131, in __call__
+    return self.current_callable(inputs)
+  File "/home/admin/anaconda3/envs/X1/lib/python3.8/site-packages/torch/_inductor/compile_fx.py", line 944, in run
+    return model(new_inputs)
+  File "/tmp/torchinductor_admin/3d/c3dpvcc33xtlonbfpyx4jiljprfm42i7ig7v5555fqs5ahhsjvud.py", line 1551, in call
+    triton_red_fused__to_copy_add_mean_mul_pow_rsqrt_8.run(buf68, buf67, arg30_1, buf87, arg3_1, buf90, 16448, 576, grid=grid(16448), stream=stream0)
+  File "/home/admin/anaconda3/envs/X1/lib/python3.8/site-packages/torch/_inductor/runtime/triton_heuristics.py", line 820, in run
+    self.autotune_to_one_config(*args, grid=grid, **kwargs)
+  File "/home/admin/anaconda3/envs/X1/lib/python3.8/site-packages/torch/_inductor/runtime/triton_heuristics.py", line 718, in autotune_to_one_config
+    timings = self.benchmark_all_configs(*args, **kwargs)
+  File "/home/admin/anaconda3/envs/X1/lib/python3.8/site-packages/torch/_dynamo/utils.py", line 231, in time_wrapper
+    r = func(*args, **kwargs)
+  File "/home/admin/anaconda3/envs/X1/lib/python3.8/site-packages/torch/_inductor/runtime/triton_heuristics.py", line 693, in benchmark_all_configs
+    timings = {
+  File "/home/admin/anaconda3/envs/X1/lib/python3.8/site-packages/torch/_inductor/runtime/triton_heuristics.py", line 694, in <dictcomp>
+    launcher: self.bench(launcher, *args, **kwargs)
+  File "/home/admin/anaconda3/envs/X1/lib/python3.8/site-packages/torch/_inductor/runtime/triton_heuristics.py", line 665, in bench
+    return do_bench_gpu(kernel_call, rep=40, fast_flush=True)
+  File "/home/admin/anaconda3/envs/X1/lib/python3.8/site-packages/torch/_inductor/runtime/runtime_utils.py", line 113, in do_bench_gpu
+    return triton_do_bench(*args, **kwargs)[0]
+  File "/home/admin/anaconda3/envs/X1/lib/python3.8/site-packages/triton/testing.py", line 148, in do_bench
+    torch.cuda.synchronize()
+  File "/home/admin/anaconda3/envs/X1/lib/python3.8/site-packages/torch/cuda/__init__.py", line 892, in synchronize
+    return torch._C._cuda_synchronize()
+KeyboardInterrupt

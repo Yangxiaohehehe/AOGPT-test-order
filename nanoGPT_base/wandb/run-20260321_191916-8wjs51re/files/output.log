@@ -1,0 +1,8 @@
+Traceback (most recent call last):
+  File "train_Random.py", line 259, in <module>
+    X, Y = get_batch('train') # fetch the very first batch
+  File "train_Random.py", line 123, in get_batch
+    data = np.memmap(os.path.join(data_dir, 'train.bin'), dtype=np.uint16, mode='r')
+  File "/home/admin/anaconda3/envs/X1/lib/python3.8/site-packages/numpy/core/memmap.py", line 228, in __new__
+    f_ctx = open(os_fspath(filename), ('r' if mode == 'c' else mode)+'b')
+FileNotFoundError: [Errno 2] No such file or directory: 'data/permute_wikitext103/train.bin'

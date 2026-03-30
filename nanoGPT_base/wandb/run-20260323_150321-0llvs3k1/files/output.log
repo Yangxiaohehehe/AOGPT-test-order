@@ -1,0 +1,195 @@
+W0323 15:03:24.362999 140556955756352 torch/fx/experimental/symbolic_shapes.py:4449] [0/0] indirect0 is not in var_ranges, defaulting to unknown range.
+W0323 15:03:24.366236 140556955756352 torch/fx/experimental/symbolic_shapes.py:4449] [0/0] indirect1 is not in var_ranges, defaulting to unknown range.
+W0323 15:03:24.392908 140556955756352 torch/fx/experimental/symbolic_shapes.py:4449] [0/0] indirect2 is not in var_ranges, defaulting to unknown range.
+W0323 15:03:26.607277 140556955756352 torch/fx/experimental/symbolic_shapes.py:4449] [0/1] indirect0 is not in var_ranges, defaulting to unknown range.
+W0323 15:03:26.609762 140556955756352 torch/fx/experimental/symbolic_shapes.py:4449] [0/1] indirect1 is not in var_ranges, defaulting to unknown range.
+W0323 15:03:26.627310 140556955756352 torch/fx/experimental/symbolic_shapes.py:4449] [0/1] indirect2 is not in var_ranges, defaulting to unknown range.
+step 0: train loss 10.8495, val loss 10.8498
+  generalization_ar_loss: train 10.8495, val 10.8495
+W0323 15:03:33.499729 140556955756352 torch/fx/experimental/symbolic_shapes.py:4449] [0/2] indirect0 is not in var_ranges, defaulting to unknown range.
+W0323 15:03:33.502305 140556955756352 torch/fx/experimental/symbolic_shapes.py:4449] [0/2] indirect1 is not in var_ranges, defaulting to unknown range.
+W0323 15:03:33.520270 140556955756352 torch/fx/experimental/symbolic_shapes.py:4449] [0/2] indirect2 is not in var_ranges, defaulting to unknown range.
+W0323 15:03:41.744781 140547853252160 torch/fx/experimental/symbolic_shapes.py:4449] [0/3] xindex is not in var_ranges, defaulting to unknown range.
+iter 0: loss 10.8484, time 20427.24ms, mfu -100.00%
+iter 50: loss 7.4462, time 162.92ms, mfu 5.32%
+iter 100: loss 7.4674, time 163.54ms, mfu 5.31%
+iter 150: loss 7.4244, time 177.72ms, mfu 5.27%
+iter 200: loss 7.4251, time 169.37ms, mfu 5.25%
+iter 250: loss 7.4496, time 163.38ms, mfu 5.26%
+iter 300: loss 7.4306, time 146.49ms, mfu 5.32%
+iter 350: loss 7.4754, time 146.43ms, mfu 5.38%
+iter 400: loss 7.4334, time 146.31ms, mfu 5.44%
+iter 450: loss 7.4076, time 146.53ms, mfu 5.48%
+step 500: train loss 7.4182, val loss 7.3886
+  generalization_ar_loss: train 7.4186, val 7.3890
+saving checkpoint to results/wikitext103-rerun-128-20260323/random-permute
+iter 500: loss 7.3495, time 6412.54ms, mfu 4.95%
+iter 550: loss 7.4722, time 169.79ms, mfu 4.96%
+iter 600: loss 7.4299, time 165.37ms, mfu 4.99%
+iter 650: loss 7.2863, time 165.91ms, mfu 5.01%
+iter 700: loss 7.3169, time 165.69ms, mfu 5.04%
+iter 750: loss 7.2619, time 164.88ms, mfu 5.06%
+iter 800: loss 7.3149, time 145.93ms, mfu 5.14%
+iter 850: loss 7.3096, time 145.76ms, mfu 5.22%
+iter 900: loss 7.1537, time 145.96ms, mfu 5.30%
+iter 950: loss 7.2218, time 146.12ms, mfu 5.36%
+step 1000: train loss 7.1610, val loss 7.1433
+  generalization_ar_loss: train 7.1614, val 7.1439
+saving checkpoint to results/wikitext103-rerun-128-20260323/random-permute
+iter 1000: loss 7.1781, time 6502.61ms, mfu 4.84%
+iter 1050: loss 7.0877, time 173.49ms, mfu 4.85%
+iter 1100: loss 7.1179, time 172.69ms, mfu 4.87%
+iter 1150: loss 7.1281, time 177.95ms, mfu 4.87%
+iter 1200: loss 7.1003, time 166.73ms, mfu 4.90%
+iter 1250: loss 7.0663, time 169.57ms, mfu 4.92%
+iter 1300: loss 7.1062, time 145.83ms, mfu 5.02%
+iter 1350: loss 7.1570, time 146.17ms, mfu 5.11%
+iter 1400: loss 7.1234, time 146.49ms, mfu 5.19%
+iter 1450: loss 6.9920, time 146.17ms, mfu 5.27%
+step 1500: train loss 7.0296, val loss 7.0102
+  generalization_ar_loss: train 7.0300, val 7.0101
+saving checkpoint to results/wikitext103-rerun-128-20260323/random-permute
+iter 1500: loss 7.1272, time 6103.73ms, mfu 4.75%
+iter 1550: loss 6.9627, time 164.98ms, mfu 4.80%
+iter 1600: loss 6.9850, time 162.77ms, mfu 4.85%
+iter 1650: loss 6.9410, time 174.46ms, mfu 4.87%
+iter 1700: loss 7.0335, time 165.81ms, mfu 4.90%
+iter 1750: loss 7.0170, time 169.89ms, mfu 4.92%
+iter 1800: loss 7.0433, time 145.89ms, mfu 5.02%
+iter 1850: loss 6.9337, time 146.12ms, mfu 5.11%
+iter 1900: loss 6.9860, time 146.21ms, mfu 5.19%
+iter 1950: loss 7.0068, time 145.96ms, mfu 5.27%
+step 2000: train loss 6.9511, val loss 6.9239
+  generalization_ar_loss: train 6.9514, val 6.9247
+saving checkpoint to results/wikitext103-rerun-128-20260323/random-permute
+iter 2000: loss 6.9936, time 6150.16ms, mfu 4.76%
+iter 2050: loss 7.0814, time 172.30ms, mfu 4.78%
+iter 2100: loss 6.9280, time 167.64ms, mfu 4.82%
+iter 2150: loss 6.9406, time 166.96ms, mfu 4.86%
+iter 2200: loss 6.8598, time 163.88ms, mfu 4.90%
+iter 2250: loss 6.8604, time 162.74ms, mfu 4.94%
+iter 2300: loss 6.9022, time 145.69ms, mfu 5.04%
+iter 2350: loss 6.9357, time 145.80ms, mfu 5.13%
+iter 2400: loss 6.8702, time 146.10ms, mfu 5.21%
+iter 2450: loss 6.8666, time 146.26ms, mfu 5.28%
+step 2500: train loss 6.8843, val loss 6.8715
+  generalization_ar_loss: train 6.8850, val 6.8719
+saving checkpoint to results/wikitext103-rerun-128-20260323/random-permute
+iter 2500: loss 6.8326, time 6118.86ms, mfu 4.77%
+iter 2550: loss 6.9467, time 160.46ms, mfu 4.83%
+iter 2600: loss 6.8224, time 181.59ms, mfu 4.82%
+iter 2650: loss 6.8796, time 165.25ms, mfu 4.87%
+iter 2700: loss 6.7793, time 173.59ms, mfu 4.88%
+iter 2750: loss 6.8158, time 177.95ms, mfu 4.88%
+iter 2800: loss 6.8497, time 145.89ms, mfu 4.98%
+iter 2850: loss 6.9001, time 146.05ms, mfu 5.08%
+iter 2900: loss 6.7972, time 145.75ms, mfu 5.16%
+iter 2950: loss 6.7660, time 146.05ms, mfu 5.24%
+step 3000: train loss 6.8083, val loss 6.7918
+  generalization_ar_loss: train 6.8084, val 6.7923
+saving checkpoint to results/wikitext103-rerun-128-20260323/random-permute
+iter 3000: loss 6.7831, time 6526.74ms, mfu 4.73%
+iter 3050: loss 6.7618, time 168.16ms, mfu 4.77%
+iter 3100: loss 6.7534, time 170.12ms, mfu 4.80%
+iter 3150: loss 6.8429, time 171.87ms, mfu 4.83%
+iter 3200: loss 6.7109, time 172.44ms, mfu 4.85%
+iter 3250: loss 6.7588, time 175.46ms, mfu 4.86%
+iter 3300: loss 6.8276, time 145.87ms, mfu 4.96%
+iter 3350: loss 6.6735, time 145.93ms, mfu 5.06%
+iter 3400: loss 6.8003, time 145.71ms, mfu 5.15%
+iter 3450: loss 6.7076, time 146.32ms, mfu 5.23%
+step 3500: train loss 6.6835, val loss 6.6844
+  generalization_ar_loss: train 6.6837, val 6.6849
+saving checkpoint to results/wikitext103-rerun-128-20260323/random-permute
+iter 3500: loss 6.6596, time 6141.95ms, mfu 4.72%
+iter 3550: loss 6.7556, time 172.94ms, mfu 4.75%
+iter 3600: loss 6.6565, time 166.16ms, mfu 4.79%
+iter 3650: loss 6.5202, time 166.91ms, mfu 4.83%
+iter 3700: loss 6.5741, time 173.21ms, mfu 4.85%
+iter 3750: loss 6.6643, time 174.41ms, mfu 4.86%
+iter 3800: loss 6.6178, time 146.09ms, mfu 4.97%
+iter 3850: loss 6.5080, time 146.14ms, mfu 5.06%
+iter 3900: loss 6.5765, time 146.23ms, mfu 5.15%
+iter 3950: loss 6.4909, time 145.56ms, mfu 5.23%
+step 4000: train loss 6.5276, val loss 6.5163
+  generalization_ar_loss: train 6.5261, val 6.5142
+saving checkpoint to results/wikitext103-rerun-128-20260323/random-permute
+iter 4000: loss 6.5079, time 6503.37ms, mfu 4.72%
+iter 4050: loss 6.5679, time 172.86ms, mfu 4.75%
+iter 4100: loss 6.5328, time 165.01ms, mfu 4.80%
+iter 4150: loss 6.4601, time 169.77ms, mfu 4.83%
+iter 4200: loss 6.5250, time 175.81ms, mfu 4.84%
+iter 4250: loss 6.5202, time 165.41ms, mfu 4.88%
+iter 4300: loss 6.5473, time 145.79ms, mfu 4.98%
+iter 4350: loss 6.3175, time 145.87ms, mfu 5.08%
+iter 4400: loss 6.4816, time 146.59ms, mfu 5.16%
+iter 4450: loss 6.3115, time 145.70ms, mfu 5.24%
+step 4500: train loss 6.4331, val loss 6.4176
+  generalization_ar_loss: train 6.4297, val 6.4148
+saving checkpoint to results/wikitext103-rerun-128-20260323/random-permute
+iter 4500: loss 6.3834, time 6569.59ms, mfu 4.73%
+iter 4550: loss 6.3132, time 170.68ms, mfu 4.76%
+iter 4600: loss 6.3745, time 170.22ms, mfu 4.80%
+iter 4650: loss 6.4241, time 165.71ms, mfu 4.84%
+iter 4700: loss 6.4207, time 171.79ms, mfu 4.86%
+iter 4750: loss 6.2388, time 145.92ms, mfu 4.97%
+iter 4800: loss 6.3537, time 145.77ms, mfu 5.06%
+iter 4850: loss 6.2963, time 146.45ms, mfu 5.15%
+iter 4900: loss 6.2284, time 145.69ms, mfu 5.23%
+iter 4950: loss 6.3324, time 172.33ms, mfu 5.21%
+step 5000: train loss 6.3070, val loss 6.2885
+  generalization_ar_loss: train 6.3037, val 6.2856
+saving checkpoint to results/wikitext103-rerun-128-20260323/random-permute
+iter 5000: loss 6.1563, time 6543.52ms, mfu 4.70%
+iter 5050: loss 6.3077, time 165.38ms, mfu 4.75%
+iter 5100: loss 6.2530, time 169.93ms, mfu 4.79%
+iter 5150: loss 6.3004, time 176.99ms, mfu 4.80%
+iter 5200: loss 6.1348, time 172.55ms, mfu 4.82%
+iter 5250: loss 6.1396, time 146.16ms, mfu 4.93%
+iter 5300: loss 6.1763, time 145.83ms, mfu 5.03%
+iter 5350: loss 6.2871, time 145.63ms, mfu 5.12%
+iter 5400: loss 6.1972, time 146.24ms, mfu 5.20%
+iter 5450: loss 6.1265, time 173.32ms, mfu 5.18%
+step 5500: train loss 6.1302, val loss 6.1171
+  generalization_ar_loss: train 6.1269, val 6.1121
+saving checkpoint to results/wikitext103-rerun-128-20260323/random-permute
+iter 5500: loss 6.2018, time 6249.56ms, mfu 4.68%
+iter 5550: loss 6.1394, time 177.71ms, mfu 4.70%
+iter 5600: loss 6.1509, time 169.18ms, mfu 4.74%
+iter 5650: loss 6.1558, time 173.66ms, mfu 4.76%
+iter 5700: loss 6.1251, time 161.35ms, mfu 4.82%
+iter 5750: loss 6.1345, time 146.17ms, mfu 4.93%
+iter 5800: loss 6.1311, time 146.23ms, mfu 5.03%
+iter 5850: loss 6.0893, time 146.50ms, mfu 5.12%
+iter 5900: loss 5.9833, time 146.30ms, mfu 5.20%
+iter 5950: loss 6.0689, time 170.20ms, mfu 5.19%
+step 6000: train loss 6.0387, val loss 6.0219
+  generalization_ar_loss: train 6.0423, val 6.0248
+saving checkpoint to results/wikitext103-rerun-128-20260323/random-permute
+iter 6000: loss 6.0207, time 6633.33ms, mfu 4.68%
+iter 6050: loss 5.9689, time 181.67ms, mfu 4.69%
+iter 6100: loss 6.0469, time 173.53ms, mfu 4.72%
+iter 6150: loss 5.9501, time 172.65ms, mfu 4.75%
+iter 6200: loss 5.8966, time 165.72ms, mfu 4.80%
+iter 6250: loss 6.0079, time 146.12ms, mfu 4.91%
+iter 6300: loss 6.0079, time 146.10ms, mfu 5.01%
+iter 6350: loss 6.0295, time 145.87ms, mfu 5.11%
+iter 6400: loss 5.9253, time 146.13ms, mfu 5.19%
+iter 6450: loss 6.0836, time 168.01ms, mfu 5.18%
+step 6500: train loss 5.9694, val loss 5.9562
+  generalization_ar_loss: train 5.9748, val 5.9614
+saving checkpoint to results/wikitext103-rerun-128-20260323/random-permute
+iter 6500: loss 5.9878, time 6168.85ms, mfu 4.68%
+iter 6550: loss 5.9039, time 173.15ms, mfu 4.71%
+iter 6600: loss 6.0004, time 172.77ms, mfu 4.74%
+iter 6650: loss 5.9065, time 173.39ms, mfu 4.77%
+iter 6700: loss 6.0258, time 175.67ms, mfu 4.78%
+iter 6750: loss 5.9056, time 145.52ms, mfu 4.90%
+iter 6800: loss 5.9502, time 145.91ms, mfu 5.00%
+iter 6850: loss 5.8023, time 146.07ms, mfu 5.10%
+iter 6900: loss 5.8665, time 146.29ms, mfu 5.18%
+iter 6950: loss 5.9286, time 167.15ms, mfu 5.18%
+step 7000: train loss 5.9210, val loss 5.9082
+  generalization_ar_loss: train 5.9234, val 5.9098
+saving checkpoint to results/wikitext103-rerun-128-20260323/random-permute
+iter 7000: loss 5.9358, time 6498.43ms, mfu 4.67%
