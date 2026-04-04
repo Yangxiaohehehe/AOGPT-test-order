@@ -1,0 +1,17 @@
+.DS_Store
+.idea/
+.ipynb_checkpoints/
+.vscode/
+__pycache__/
+*.pyc
+*.pkl
+*.bin
+*.pt
+*.pth
+*.ckpt
+*.safetensors
+wandb/
+*/wandb/
+input.txt
+env/
+venv/

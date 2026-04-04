@@ -1,0 +1,3 @@
+[2026-04-02 00:43:33] supervisor started
+[2026-04-02 00:43:33] watching random run: python train.py config/WikiText103/random.py --wandb_run_name=wikitext103-random-bs128-20260402 --out_dir=out-wikitext103-random-bs128-20260402
+[2026-04-02 00:43:33] watching learned run: python train.py config/WikiText103/learned.py --wandb_run_name=wikitext103-learned-bs128-20260402 --out_dir=out-wikitext103-learned-bs128-20260402

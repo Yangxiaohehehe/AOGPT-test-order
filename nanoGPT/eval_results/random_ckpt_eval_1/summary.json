@@ -1,0 +1,101 @@
+{
+  "ckpt_path": "out-wikitext103-random/ckpt.pt",
+  "out_dir": "eval_results/random_ckpt_eval_1",
+  "dataset": "wikitext103",
+  "split": "val",
+  "batch_size": 64,
+  "block_size": 128,
+  "num_batches": 200,
+  "num_random_seeds": 5,
+  "swap_pairs": [
+    [
+      10,
+      120
+    ]
+  ],
+  "seed": 12345,
+  "random_seeds": [
+    1501552845,
+    488200390,
+    1693606510,
+    680233354,
+    438466540
+  ],
+  "device": "cuda:1",
+  "dtype": "bfloat16",
+  "iter_num": 18500,
+  "best_val_loss": 4.37498664855957,
+  "modes": [
+    "AR",
+    "Swap",
+    "Random"
+  ],
+  "ar_curve_mean": 4.3907647132873535,
+  "random_curve_mean": 4.3681230545043945,
+  "order_distance_to_ar": {
+    "AR": {
+      "order_type": "AR",
+      "kendall_tau_mean": 1.0,
+      "kendall_tau_std": 0.0,
+      "kendall_tau_min": 1.0,
+      "kendall_tau_max": 1.0,
+      "num_samples": 12800
+    },
+    "swap_10_120": {
+      "order_type": "Swap",
+      "kendall_tau_mean": 0.9461122047244095,
+      "kendall_tau_std": 0.0,
+      "kendall_tau_min": 0.9461122047244095,
+      "kendall_tau_max": 0.9461122047244095,
+      "num_samples": 12800
+    },
+    "random_seed_1501552845": {
+      "order_type": "Random",
+      "kendall_tau_mean": -0.0004560816006397632,
+      "kendall_tau_std": 0.059496395408036584,
+      "kendall_tau_min": -0.21382874015748032,
+      "kendall_tau_max": 0.24876968503937003,
+      "num_samples": 12800
+    },
+    "random_seed_488200390": {
+      "order_type": "Random",
+      "kendall_tau_mean": 0.0005091966043307097,
+      "kendall_tau_std": 0.06006613718664224,
+      "kendall_tau_min": -0.21678149606299213,
+      "kendall_tau_max": 0.23966535433070868,
+      "num_samples": 12800
+    },
+    "random_seed_1693606510": {
+      "order_type": "Random",
+      "kendall_tau_mean": -0.0005820158710629921,
+      "kendall_tau_std": 0.05920941357694908,
+      "kendall_tau_min": -0.21628937007874005,
+      "kendall_tau_max": 0.22834645669291342,
+      "num_samples": 12800
+    },
+    "random_seed_680233354": {
+      "order_type": "Random",
+      "kendall_tau_mean": -2.170352485236244e-05,
+      "kendall_tau_std": 0.05945190333439479,
+      "kendall_tau_min": -0.2470472440944882,
+      "kendall_tau_max": 0.2079232283464567,
+      "num_samples": 12800
+    },
+    "random_seed_438466540": {
+      "order_type": "Random",
+      "kendall_tau_mean": -9.217750369094457e-05,
+      "kendall_tau_std": 0.06089152293441805,
+      "kendall_tau_min": -0.23425196850393704,
+      "kendall_tau_max": 0.23351377952755903,
+      "num_samples": 12800
+    },
+    "random_seed_stats": {
+      "order_type": "Random",
+      "kendall_tau_mean": -0.00012855637918307052,
+      "kendall_tau_std": 0.0003827187229566046,
+      "kendall_tau_min": -0.0005820158710629921,
+      "kendall_tau_max": 0.0005091966043307097,
+      "num_samples": 64000
+    }
+  }
+}

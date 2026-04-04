@@ -1,0 +1,35 @@
+{
+  "ckpt_path": "out-wikitext103-random/ckpt.pt",
+  "out_dir": "eval_results/random_ckpt_eval",
+  "dataset": "wikitext103",
+  "split": "val",
+  "batch_size": 64,
+  "block_size": 128,
+  "num_batches": 200,
+  "num_random_seeds": 5,
+  "swap_pairs": [
+    [
+      1,
+      5
+    ]
+  ],
+  "seed": 12345,
+  "random_seeds": [
+    1501552845,
+    488200390,
+    1693606510,
+    680233354,
+    438466540
+  ],
+  "device": "cuda:1",
+  "dtype": "bfloat16",
+  "iter_num": 18500,
+  "best_val_loss": 4.37498664855957,
+  "modes": [
+    "AR",
+    "Swap",
+    "Random"
+  ],
+  "ar_curve_mean": 4.3907647132873535,
+  "random_curve_mean": 4.3681230545043945
+}
